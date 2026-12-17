@@ -1,0 +1,4463 @@
+{
+ "surum": 1,
+ "aciklama": "Değerler 100 g başına. Kaynak: USDA FoodData Central SR Legacy (2018-04, kamu malı); tarifler bileşenlerinden hesaplanmıştır.",
+ "besinler": [
+  {
+   "id": "ekmek_beyaz",
+   "ad": "Beyaz ekmek",
+   "kategori": "ekmek-tahil",
+   "kcal": 266,
+   "protein": 8.9,
+   "karb": 49.4,
+   "yag": 3.3,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 dilim",
+     "gram": 28
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1/4 somun",
+     "gram": 60
+    }
+   ],
+   "kaynak": "USDA FDC 174924 (SR Legacy: Bread, white, commercially prepared (includes soft bread crumbs))"
+  },
+  {
+   "id": "ekmek_tam_bugday",
+   "ad": "Tam buğday ekmeği",
+   "kategori": "ekmek-tahil",
+   "kcal": 252,
+   "protein": 12.5,
+   "karb": 42.7,
+   "yag": 3.5,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 dilim",
+     "gram": 32
+    }
+   ],
+   "kaynak": "USDA FDC 172688 (SR Legacy: Bread, whole-wheat, commercially prepared)"
+  },
+  {
+   "id": "ekmek_cavdar",
+   "ad": "Çavdar ekmeği",
+   "kategori": "ekmek-tahil",
+   "kcal": 259,
+   "protein": 8.5,
+   "karb": 48.3,
+   "yag": 3.3,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 dilim",
+     "gram": 32
+    }
+   ],
+   "kaynak": "USDA FDC 172684 (SR Legacy: Bread, rye)"
+  },
+  {
+   "id": "ekmek_cok_tahilli",
+   "ad": "Çok tahıllı ekmek",
+   "kategori": "ekmek-tahil",
+   "kcal": 265,
+   "protein": 13.4,
+   "karb": 43.3,
+   "yag": 4.2,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 dilim",
+     "gram": 30
+    }
+   ],
+   "kaynak": "USDA FDC 168013 (SR Legacy: Bread, multi-grain (includes whole-grain))"
+  },
+  {
+   "id": "ekmek_baget",
+   "ad": "Baget (Fransız ekmeği)",
+   "kategori": "ekmek-tahil",
+   "kcal": 272,
+   "protein": 10.8,
+   "karb": 51.9,
+   "yag": 2.4,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 dilim",
+     "gram": 30
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1/4 baget",
+     "gram": 60
+    }
+   ],
+   "kaynak": "USDA FDC 172675 (SR Legacy: Bread, french or vienna (includes sourdough))"
+  },
+  {
+   "id": "pide_ekmegi",
+   "ad": "Pide / pita ekmeği",
+   "kategori": "ekmek-tahil",
+   "kcal": 275,
+   "protein": 9.1,
+   "karb": 55.7,
+   "yag": 1.2,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 60
+    }
+   ],
+   "kaynak": "USDA FDC 174915 (SR Legacy: Bread, pita, white, enriched)"
+  },
+  {
+   "id": "tortilla_un",
+   "ad": "Tortilla (un, dürüm)",
+   "kategori": "ekmek-tahil",
+   "kcal": 306,
+   "protein": 8.2,
+   "karb": 49.4,
+   "yag": 8,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 45
+    }
+   ],
+   "kaynak": "USDA FDC 175037 (SR Legacy: Tortillas, ready-to-bake or -fry, flour, refrigerated)"
+  },
+  {
+   "id": "bagel",
+   "ad": "Bagel (sade)",
+   "kategori": "ekmek-tahil",
+   "kcal": 264,
+   "protein": 10.6,
+   "karb": 52.4,
+   "yag": 1.3,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 95
+    }
+   ],
+   "kaynak": "USDA FDC 174899 (SR Legacy: Bagels, plain, enriched, with calcium propionate (includes onion, poppy, sesame))"
+  },
+  {
+   "id": "hamburger_ekmegi",
+   "ad": "Hamburger ekmeği",
+   "kategori": "ekmek-tahil",
+   "kcal": 279,
+   "protein": 9.8,
+   "karb": 50.1,
+   "yag": 3.9,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 50
+    }
+   ],
+   "kaynak": "USDA FDC 172796 (SR Legacy: Rolls, hamburger or hotdog, plain)"
+  },
+  {
+   "id": "kraker",
+   "ad": "Kraker (tuzlu)",
+   "kategori": "ekmek-tahil",
+   "kcal": 510,
+   "protein": 6.6,
+   "karb": 61.3,
+   "yag": 26.4,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 3
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1 avuç",
+     "gram": 30
+    }
+   ],
+   "kaynak": "USDA FDC 174982 (SR Legacy: Crackers, standard snack-type, regular)"
+  },
+  {
+   "id": "pirinc_beyaz_haslanmis",
+   "ad": "Pirinç, haşlanmış (beyaz, sade)",
+   "kategori": "ekmek-tahil",
+   "kcal": 130,
+   "protein": 2.7,
+   "karb": 28.2,
+   "yag": 0.3,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 tabak",
+     "gram": 180
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 25
+    }
+   ],
+   "kaynak": "USDA FDC 168878 (SR Legacy: Rice, white, long-grain, regular, enriched, cooked)"
+  },
+  {
+   "id": "pirinc_esmer_haslanmis",
+   "ad": "Esmer pirinç, haşlanmış",
+   "kategori": "ekmek-tahil",
+   "kcal": 123,
+   "protein": 2.7,
+   "karb": 25.6,
+   "yag": 1,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 tabak",
+     "gram": 180
+    }
+   ],
+   "kaynak": "USDA FDC 169704 (SR Legacy: Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program))"
+  },
+  {
+   "id": "bulgur_pismis",
+   "ad": "Bulgur, pişmiş (sade)",
+   "kategori": "ekmek-tahil",
+   "kcal": 83,
+   "protein": 3.1,
+   "karb": 18.6,
+   "yag": 0.2,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 tabak",
+     "gram": 180
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 25
+    }
+   ],
+   "kaynak": "USDA FDC 170287 (SR Legacy: Bulgur, cooked)"
+  },
+  {
+   "id": "bulgur_kuru",
+   "ad": "Bulgur, çiğ",
+   "kategori": "ekmek-tahil",
+   "kcal": 342,
+   "protein": 12.3,
+   "karb": 75.9,
+   "yag": 1.3,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 12
+    }
+   ],
+   "kaynak": "USDA FDC 170688 (SR Legacy: Bulgur, dry)"
+  },
+  {
+   "id": "makarna_haslanmis",
+   "ad": "Makarna, haşlanmış (sade)",
+   "kategori": "ekmek-tahil",
+   "kcal": 158,
+   "protein": 5.8,
+   "karb": 30.9,
+   "yag": 0.9,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 tabak",
+     "gram": 200
+    }
+   ],
+   "kaynak": "USDA FDC 169737 (SR Legacy: Pasta, cooked, enriched, without added salt)"
+  },
+  {
+   "id": "makarna_tam_bugday_haslanmis",
+   "ad": "Tam buğday makarna, haşlanmış",
+   "kategori": "ekmek-tahil",
+   "kcal": 149,
+   "protein": 6,
+   "karb": 30.1,
+   "yag": 1.7,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 tabak",
+     "gram": 200
+    }
+   ],
+   "kaynak": "USDA FDC 168910 (SR Legacy: Pasta, whole-wheat, cooked (Includes foods for USDA's Food Distribution Program))"
+  },
+  {
+   "id": "eriste_haslanmis",
+   "ad": "Yumurtalı erişte, haşlanmış",
+   "kategori": "ekmek-tahil",
+   "kcal": 138,
+   "protein": 4.5,
+   "karb": 25.2,
+   "yag": 2.1,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 tabak",
+     "gram": 160
+    }
+   ],
+   "kaynak": "USDA FDC 168919 (SR Legacy: Noodles, egg, cooked, enriched, with added salt)"
+  },
+  {
+   "id": "kuskus_pismis",
+   "ad": "Kuskus, pişmiş",
+   "kategori": "ekmek-tahil",
+   "kcal": 112,
+   "protein": 3.8,
+   "karb": 23.2,
+   "yag": 0.2,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 tabak",
+     "gram": 160
+    }
+   ],
+   "kaynak": "USDA FDC 169700 (SR Legacy: Couscous, cooked)"
+  },
+  {
+   "id": "yulaf_ezmesi_kuru",
+   "ad": "Yulaf ezmesi (kuru)",
+   "kategori": "ekmek-tahil",
+   "kcal": 379,
+   "protein": 13.2,
+   "karb": 67.7,
+   "yag": 6.5,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kase (kuru)",
+     "gram": 40
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 7
+    }
+   ],
+   "kaynak": "USDA FDC 173904 (SR Legacy: Cereals, oats, regular and quick, not fortified, dry)"
+  },
+  {
+   "id": "yulaf_lapasi",
+   "ad": "Yulaf lapası (suyla pişmiş)",
+   "kategori": "ekmek-tahil",
+   "kcal": 71,
+   "protein": 2.5,
+   "karb": 12,
+   "yag": 1.5,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kase",
+     "gram": 240
+    }
+   ],
+   "kaynak": "USDA FDC 173905 (SR Legacy: Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt)"
+  },
+  {
+   "id": "bugday_unu",
+   "ad": "Buğday unu (beyaz)",
+   "kategori": "ekmek-tahil",
+   "kcal": 364,
+   "protein": 10.3,
+   "karb": 76.3,
+   "yag": 1,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 10
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1 su bardağı",
+     "gram": 125
+    }
+   ],
+   "kaynak": "USDA FDC 168894 (SR Legacy: Wheat flour, white, all-purpose, enriched, bleached)"
+  },
+  {
+   "id": "misir_unu",
+   "ad": "Mısır unu",
+   "kategori": "ekmek-tahil",
+   "kcal": 362,
+   "protein": 8.1,
+   "karb": 76.9,
+   "yag": 3.6,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 9
+    }
+   ],
+   "kaynak": "USDA FDC 169697 (SR Legacy: Cornmeal, whole-grain, yellow)"
+  },
+  {
+   "id": "granola",
+   "ad": "Granola",
+   "kategori": "ekmek-tahil",
+   "kcal": 489,
+   "protein": 13.7,
+   "karb": 53.9,
+   "yag": 24.3,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kase",
+     "gram": 45
+    }
+   ],
+   "kaynak": "USDA FDC 171646 (SR Legacy: Cereals ready-to-eat, granola, homemade)"
+  },
+  {
+   "id": "misir_patlamis",
+   "ad": "Patlamış mısır (havada, yağsız)",
+   "kategori": "atistirmalik",
+   "kcal": 387,
+   "protein": 12.9,
+   "karb": 77.8,
+   "yag": 4.5,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kase",
+     "gram": 15
+    }
+   ],
+   "kaynak": "USDA FDC 167959 (SR Legacy: Snacks, popcorn, air-popped)"
+  },
+  {
+   "id": "mercimek_yesil_haslanmis",
+   "ad": "Yeşil mercimek, haşlanmış",
+   "kategori": "baklagil",
+   "kcal": 116,
+   "protein": 9,
+   "karb": 20.1,
+   "yag": 0.4,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kase",
+     "gram": 200
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 20
+    }
+   ],
+   "kaynak": "USDA FDC 172421 (SR Legacy: Lentils, mature seeds, cooked, boiled, without salt)"
+  },
+  {
+   "id": "mercimek_kirmizi_kuru",
+   "ad": "Kırmızı mercimek, çiğ",
+   "kategori": "baklagil",
+   "kcal": 358,
+   "protein": 23.9,
+   "karb": 63.1,
+   "yag": 2.2,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 14
+    }
+   ],
+   "kaynak": "USDA FDC 174284 (SR Legacy: Lentils, pink or red, raw)"
+  },
+  {
+   "id": "mercimek_yesil_kuru",
+   "ad": "Yeşil mercimek, çiğ",
+   "kategori": "baklagil",
+   "kcal": 352,
+   "protein": 24.6,
+   "karb": 63.4,
+   "yag": 1.1,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 14
+    }
+   ],
+   "kaynak": "USDA FDC 172420 (SR Legacy: Lentils, raw)"
+  },
+  {
+   "id": "nohut_haslanmis",
+   "ad": "Nohut, haşlanmış",
+   "kategori": "baklagil",
+   "kcal": 164,
+   "protein": 8.9,
+   "karb": 27.4,
+   "yag": 2.6,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kase",
+     "gram": 160
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 15
+    }
+   ],
+   "kaynak": "USDA FDC 173757 (SR Legacy: Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt)"
+  },
+  {
+   "id": "nohut_kuru",
+   "ad": "Nohut, çiğ",
+   "kategori": "baklagil",
+   "kcal": 378,
+   "protein": 20.5,
+   "karb": 63,
+   "yag": 6,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 14
+    }
+   ],
+   "kaynak": "USDA FDC 173756 (SR Legacy: Chickpeas (garbanzo beans, bengal gram), mature seeds, raw)"
+  },
+  {
+   "id": "kuru_fasulye_haslanmis",
+   "ad": "Kuru fasulye (beyaz), sade haşlanmış",
+   "kategori": "baklagil",
+   "kcal": 139,
+   "protein": 9.7,
+   "karb": 25.1,
+   "yag": 0.4,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kase",
+     "gram": 200
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 18
+    }
+   ],
+   "kaynak": "USDA FDC 175203 (SR Legacy: Beans, white, mature seeds, cooked, boiled, without salt)"
+  },
+  {
+   "id": "barbunya_haslanmis",
+   "ad": "Barbunya / pinto fasulyesi, haşlanmış",
+   "kategori": "baklagil",
+   "kcal": 143,
+   "protein": 9,
+   "karb": 26.2,
+   "yag": 0.7,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kase",
+     "gram": 200
+    }
+   ],
+   "kaynak": "USDA FDC 175200 (SR Legacy: Beans, pinto, mature seeds, cooked, boiled, without salt); not: Pinto fasulyesi; barbunyaya yakın"
+  },
+  {
+   "id": "kirmizi_fasulye_haslanmis",
+   "ad": "Kırmızı fasulye, haşlanmış",
+   "kategori": "baklagil",
+   "kcal": 127,
+   "protein": 8.7,
+   "karb": 22.8,
+   "yag": 0.5,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kase",
+     "gram": 200
+    }
+   ],
+   "kaynak": "USDA FDC 173740 (SR Legacy: Beans, kidney, all types, mature seeds, cooked, boiled, without salt)"
+  },
+  {
+   "id": "bakla_haslanmis",
+   "ad": "Kuru bakla, haşlanmış",
+   "kategori": "baklagil",
+   "kcal": 110,
+   "protein": 7.6,
+   "karb": 19.7,
+   "yag": 0.4,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kase",
+     "gram": 170
+    }
+   ],
+   "kaynak": "USDA FDC 173753 (SR Legacy: Broadbeans (fava beans), mature seeds, cooked, boiled, without salt)"
+  },
+  {
+   "id": "humus_hazir",
+   "ad": "Humus (hazır)",
+   "kategori": "baklagil",
+   "kcal": 237,
+   "protein": 7.8,
+   "karb": 15,
+   "yag": 17.8,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "2 yemek kaşığı",
+     "gram": 30
+    }
+   ],
+   "kaynak": "USDA FDC 174289 (SR Legacy: Hummus, commercial)"
+  },
+  {
+   "id": "tofu",
+   "ad": "Tofu (sert)",
+   "kategori": "baklagil",
+   "kcal": 144,
+   "protein": 17.3,
+   "karb": 2.8,
+   "yag": 8.7,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 dilim",
+     "gram": 85
+    }
+   ],
+   "kaynak": "USDA FDC 172475 (SR Legacy: Tofu, raw, firm, prepared with calcium sulfate)"
+  },
+  {
+   "id": "sut_tam_yagli",
+   "ad": "Süt (tam yağlı)",
+   "kategori": "sut-urunleri",
+   "kcal": 61,
+   "protein": 3.2,
+   "karb": 4.8,
+   "yag": 3.3,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 su bardağı",
+     "gram": 206
+    }
+   ],
+   "kaynak": "USDA FDC 171265 (SR Legacy: Milk, whole, 3.25% milkfat, with added vitamin D)"
+  },
+  {
+   "id": "sut_yarim_yagli",
+   "ad": "Süt (yarım yağlı, %2)",
+   "kategori": "sut-urunleri",
+   "kcal": 50,
+   "protein": 3.3,
+   "karb": 4.8,
+   "yag": 2,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 su bardağı",
+     "gram": 206
+    }
+   ],
+   "kaynak": "USDA FDC 171267 (SR Legacy: Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D)"
+  },
+  {
+   "id": "sut_yagsiz",
+   "ad": "Süt (yağsız)",
+   "kategori": "sut-urunleri",
+   "kcal": 34,
+   "protein": 3.4,
+   "karb": 5,
+   "yag": 0.1,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 su bardağı",
+     "gram": 206
+    }
+   ],
+   "kaynak": "USDA FDC 171269 (SR Legacy: Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim))"
+  },
+  {
+   "id": "sut_kakaolu",
+   "ad": "Kakaolu süt",
+   "kategori": "sut-urunleri",
+   "kcal": 83,
+   "protein": 3.2,
+   "karb": 10.3,
+   "yag": 3.4,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 su bardağı",
+     "gram": 210
+    }
+   ],
+   "kaynak": "USDA FDC 170879 (SR Legacy: Milk, chocolate, fluid, commercial, whole, with added vitamin A and vitamin D)"
+  },
+  {
+   "id": "yogurt_tam_yagli",
+   "ad": "Yoğurt (tam yağlı)",
+   "kategori": "sut-urunleri",
+   "kcal": 61,
+   "protein": 3.5,
+   "karb": 4.7,
+   "yag": 3.3,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kase",
+     "gram": 200
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 17
+    },
+    {
+     "birim": "adet",
+     "ad": "1 küçük kase",
+     "gram": 150
+    }
+   ],
+   "kaynak": "USDA FDC 171284 (SR Legacy: Yogurt, plain, whole milk)"
+  },
+  {
+   "id": "yogurt_az_yagli",
+   "ad": "Yoğurt (az yağlı)",
+   "kategori": "sut-urunleri",
+   "kcal": 63,
+   "protein": 5.3,
+   "karb": 7,
+   "yag": 1.6,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kase",
+     "gram": 200
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 17
+    }
+   ],
+   "kaynak": "USDA FDC 170886 (SR Legacy: Yogurt, plain, low fat)"
+  },
+  {
+   "id": "yogurt_yagsiz",
+   "ad": "Yoğurt (yağsız)",
+   "kategori": "sut-urunleri",
+   "kcal": 56,
+   "protein": 5.7,
+   "karb": 7.7,
+   "yag": 0.2,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kase",
+     "gram": 200
+    }
+   ],
+   "kaynak": "USDA FDC 170887 (SR Legacy: Yogurt, plain, skim milk)"
+  },
+  {
+   "id": "yogurt_suzme_yagsiz",
+   "ad": "Süzme yoğurt (yağsız, Yunan tipi)",
+   "kategori": "sut-urunleri",
+   "kcal": 59,
+   "protein": 10.2,
+   "karb": 3.6,
+   "yag": 0.4,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kase",
+     "gram": 170
+    }
+   ],
+   "kaynak": "USDA FDC 170894 (SR Legacy: Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Program))"
+  },
+  {
+   "id": "kefir",
+   "ad": "Kefir (az yağlı, sade)",
+   "kategori": "sut-urunleri",
+   "kcal": 43,
+   "protein": 3.8,
+   "karb": 4.8,
+   "yag": 1,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 su bardağı",
+     "gram": 240
+    }
+   ],
+   "kaynak": "USDA FDC 170904 (SR Legacy: Kefir, lowfat, plain, LIFEWAY)"
+  },
+  {
+   "id": "peynir_beyaz",
+   "ad": "Beyaz peynir",
+   "kategori": "sut-urunleri",
+   "kcal": 265,
+   "protein": 14.2,
+   "karb": 3.9,
+   "yag": 21.5,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 dilim (kibrit kutusu)",
+     "gram": 30
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı (ezilmiş)",
+     "gram": 15
+    }
+   ],
+   "kaynak": "USDA FDC 173420 (SR Legacy: Cheese, feta); not: Feta; Türk beyaz peynirine yakın"
+  },
+  {
+   "id": "peynir_cedar",
+   "ad": "Çedar peyniri",
+   "kategori": "sut-urunleri",
+   "kcal": 403,
+   "protein": 22.9,
+   "karb": 3.4,
+   "yag": 33.3,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 dilim",
+     "gram": 20
+    }
+   ],
+   "kaynak": "USDA FDC 173414 (SR Legacy: Cheese, cheddar (Includes foods for USDA's Food Distribution Program))"
+  },
+  {
+   "id": "peynir_gouda",
+   "ad": "Gouda peyniri (kaşara yakın)",
+   "kategori": "sut-urunleri",
+   "kcal": 356,
+   "protein": 24.9,
+   "karb": 2.2,
+   "yag": 27.4,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 dilim",
+     "gram": 20
+    }
+   ],
+   "kaynak": "USDA FDC 171241 (SR Legacy: Cheese, gouda)"
+  },
+  {
+   "id": "peynir_mozzarella",
+   "ad": "Mozzarella peyniri",
+   "kategori": "sut-urunleri",
+   "kcal": 299,
+   "protein": 22.2,
+   "karb": 2.4,
+   "yag": 22.1,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 dilim",
+     "gram": 28
+    }
+   ],
+   "kaynak": "USDA FDC 170845 (SR Legacy: Cheese, mozzarella, whole milk)"
+  },
+  {
+   "id": "peynir_lor",
+   "ad": "Lor / cottage peyniri",
+   "kategori": "sut-urunleri",
+   "kcal": 98,
+   "protein": 11.1,
+   "karb": 3.4,
+   "yag": 4.3,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kase",
+     "gram": 110
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 14
+    }
+   ],
+   "kaynak": "USDA FDC 172179 (SR Legacy: Cheese, cottage, creamed, large or small curd)"
+  },
+  {
+   "id": "peynir_krem",
+   "ad": "Krem peynir",
+   "kategori": "sut-urunleri",
+   "kcal": 350,
+   "protein": 6.2,
+   "karb": 5.5,
+   "yag": 34.4,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 15
+    }
+   ],
+   "kaynak": "USDA FDC 173418 (SR Legacy: Cheese, cream)"
+  },
+  {
+   "id": "peynir_rikotta",
+   "ad": "Ricotta peyniri",
+   "kategori": "sut-urunleri",
+   "kcal": 150,
+   "protein": 7.5,
+   "karb": 7.3,
+   "yag": 10.2,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 15
+    }
+   ],
+   "kaynak": "USDA FDC 170851 (SR Legacy: Cheese, ricotta, whole milk)"
+  },
+  {
+   "id": "peynir_parmesan",
+   "ad": "Parmesan peyniri (rendelenmiş)",
+   "kategori": "sut-urunleri",
+   "kcal": 420,
+   "protein": 28.4,
+   "karb": 13.9,
+   "yag": 27.8,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 5
+    }
+   ],
+   "kaynak": "USDA FDC 171247 (SR Legacy: Cheese, parmesan, grated)"
+  },
+  {
+   "id": "peynir_keci",
+   "ad": "Keçi peyniri (yarı yumuşak)",
+   "kategori": "sut-urunleri",
+   "kcal": 364,
+   "protein": 21.6,
+   "karb": 0.1,
+   "yag": 29.8,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 dilim",
+     "gram": 28
+    }
+   ],
+   "kaynak": "USDA FDC 173433 (SR Legacy: Cheese, goat, semisoft type)"
+  },
+  {
+   "id": "tereyagi",
+   "ad": "Tereyağı",
+   "kategori": "yag-sos",
+   "kcal": 717,
+   "protein": 0.9,
+   "karb": 0.1,
+   "yag": 81.1,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 tatlı kaşığı",
+     "gram": 5
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 14
+    }
+   ],
+   "kaynak": "USDA FDC 173410 (SR Legacy: Butter, salted)"
+  },
+  {
+   "id": "krema",
+   "ad": "Krema (sıvı, yüksek yağlı)",
+   "kategori": "sut-urunleri",
+   "kcal": 340,
+   "protein": 2.8,
+   "karb": 2.8,
+   "yag": 36.1,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 15
+    }
+   ],
+   "kaynak": "USDA FDC 170859 (SR Legacy: Cream, fluid, heavy whipping)"
+  },
+  {
+   "id": "eksi_krema",
+   "ad": "Ekşi krema",
+   "kategori": "sut-urunleri",
+   "kcal": 198,
+   "protein": 2.4,
+   "karb": 4.6,
+   "yag": 19.4,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 12
+    }
+   ],
+   "kaynak": "USDA FDC 171257 (SR Legacy: Cream, sour, cultured)"
+  },
+  {
+   "id": "yumurta_tam",
+   "ad": "Yumurta (çiğ, bütün)",
+   "kategori": "yumurta",
+   "kcal": 143,
+   "protein": 12.6,
+   "karb": 0.7,
+   "yag": 9.5,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 50
+    }
+   ],
+   "kaynak": "USDA FDC 171287 (SR Legacy: Egg, whole, raw, fresh)"
+  },
+  {
+   "id": "yumurta_haslanmis",
+   "ad": "Yumurta, haşlanmış",
+   "kategori": "yumurta",
+   "kcal": 155,
+   "protein": 12.6,
+   "karb": 1.1,
+   "yag": 10.6,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 50
+    }
+   ],
+   "kaynak": "USDA FDC 173424 (SR Legacy: Egg, whole, cooked, hard-boiled)"
+  },
+  {
+   "id": "yumurta_sahanda",
+   "ad": "Yumurta, sahanda",
+   "kategori": "yumurta",
+   "kcal": 196,
+   "protein": 13.6,
+   "karb": 0.8,
+   "yag": 14.8,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 46
+    }
+   ],
+   "kaynak": "USDA FDC 173423 (SR Legacy: Egg, whole, cooked, fried)"
+  },
+  {
+   "id": "yumurta_beyazi",
+   "ad": "Yumurta akı (çiğ)",
+   "kategori": "yumurta",
+   "kcal": 52,
+   "protein": 10.9,
+   "karb": 0.7,
+   "yag": 0.2,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 33
+    }
+   ],
+   "kaynak": "USDA FDC 172183 (SR Legacy: Egg, white, raw, fresh)"
+  },
+  {
+   "id": "yumurta_sarisi",
+   "ad": "Yumurta sarısı (çiğ)",
+   "kategori": "yumurta",
+   "kcal": 322,
+   "protein": 15.9,
+   "karb": 3.6,
+   "yag": 26.5,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 17
+    }
+   ],
+   "kaynak": "USDA FDC 172184 (SR Legacy: Egg, yolk, raw, fresh)"
+  },
+  {
+   "id": "dondurma_vanilyali",
+   "ad": "Dondurma (vanilyalı)",
+   "kategori": "tatli",
+   "kcal": 207,
+   "protein": 3.5,
+   "karb": 23.6,
+   "yag": 11,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 top",
+     "gram": 66
+    }
+   ],
+   "kaynak": "USDA FDC 167575 (SR Legacy: Ice creams, vanilla)"
+  },
+  {
+   "id": "tavuk_gogsu_pismis",
+   "ad": "Tavuk göğsü, fırında (derisiz)",
+   "kategori": "et-tavuk",
+   "kcal": 165,
+   "protein": 31,
+   "karb": 0,
+   "yag": 3.6,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 120
+    }
+   ],
+   "kaynak": "USDA FDC 171477 (SR Legacy: Chicken, broilers or fryers, breast, meat only, cooked, roasted)"
+  },
+  {
+   "id": "tavuk_but_pismis",
+   "ad": "Tavuk but, fırında (derisiz)",
+   "kategori": "et-tavuk",
+   "kcal": 179,
+   "protein": 24.8,
+   "karb": 0,
+   "yag": 8.2,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 100
+    }
+   ],
+   "kaynak": "USDA FDC 172388 (SR Legacy: Chicken, broilers or fryers, thigh, meat only, cooked, roasted)"
+  },
+  {
+   "id": "tavuk_baget_derili",
+   "ad": "Tavuk baget, fırında (derili)",
+   "kategori": "et-tavuk",
+   "kcal": 191,
+   "protein": 23.4,
+   "karb": 0,
+   "yag": 10.2,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 75
+    }
+   ],
+   "kaynak": "USDA FDC 173612 (SR Legacy: Chicken, broilers or fryers, drumstick, meat and skin, cooked, roasted)"
+  },
+  {
+   "id": "hindi_pismis",
+   "ad": "Hindi eti, fırında",
+   "kategori": "et-tavuk",
+   "kcal": 159,
+   "protein": 29.1,
+   "karb": 0,
+   "yag": 3.8,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 100
+    }
+   ],
+   "kaynak": "USDA FDC 171481 (SR Legacy: Turkey, whole, meat only, cooked, roasted)"
+  },
+  {
+   "id": "hindi_fume",
+   "ad": "Hindi füme (dilimli)",
+   "kategori": "et-tavuk",
+   "kcal": 106,
+   "protein": 14.8,
+   "karb": 2.2,
+   "yag": 3.8,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 dilim",
+     "gram": 15
+    }
+   ],
+   "kaynak": "USDA FDC 172941 (SR Legacy: Turkey breast, sliced, prepackaged)"
+  },
+  {
+   "id": "dana_kiyma_cig",
+   "ad": "Dana kıyma (%20 yağlı, çiğ)",
+   "kategori": "et-tavuk",
+   "kcal": 254,
+   "protein": 17.2,
+   "karb": 0,
+   "yag": 20,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 100
+    }
+   ],
+   "kaynak": "USDA FDC 174036 (SR Legacy: Beef, ground, 80% lean meat / 20% fat, raw)"
+  },
+  {
+   "id": "dana_kiyma_pismis",
+   "ad": "Dana kıyma (%15 yağlı), ızgara pişmiş",
+   "kategori": "et-tavuk",
+   "kcal": 250,
+   "protein": 25.9,
+   "karb": 0,
+   "yag": 15.4,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 köfte",
+     "gram": 75
+    }
+   ],
+   "kaynak": "USDA FDC 174032 (SR Legacy: Beef, ground, 85% lean meat / 15% fat, patty, cooked, broiled)"
+  },
+  {
+   "id": "dana_biftek_izgara",
+   "ad": "Dana biftek (kontrfile tipi), ızgara",
+   "kategori": "et-tavuk",
+   "kcal": 183,
+   "protein": 30.6,
+   "karb": 0,
+   "yag": 5.8,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 120
+    }
+   ],
+   "kaynak": "USDA FDC 168634 (SR Legacy: Beef, top sirloin, steak, separable lean only, trimmed to 0\" fat, all grades, cooked, broiled)"
+  },
+  {
+   "id": "dana_but_yagsiz_haslama",
+   "ad": "Dana but (yağsız), tencerede pişmiş",
+   "kategori": "et-tavuk",
+   "kcal": 207,
+   "protein": 36.1,
+   "karb": 0,
+   "yag": 5.8,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 100
+    }
+   ],
+   "kaynak": "USDA FDC 170235 (SR Legacy: Beef, round, top round, separable lean only, trimmed to 0\" fat, choice, cooked, braised)"
+  },
+  {
+   "id": "dana_kol_guvec",
+   "ad": "Dana kol (yağlı), güveçte pişmiş",
+   "kategori": "et-tavuk",
+   "kcal": 297,
+   "protein": 28.9,
+   "karb": 0,
+   "yag": 19.2,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 100
+    }
+   ],
+   "kaynak": "USDA FDC 170213 (SR Legacy: Beef, chuck, arm pot roast, separable lean and fat, trimmed to 0\" fat, all grades, cooked, braised)"
+  },
+  {
+   "id": "kuzu_but_firin",
+   "ad": "Kuzu but, fırında",
+   "kategori": "et-tavuk",
+   "kcal": 246,
+   "protein": 24.8,
+   "karb": 0,
+   "yag": 15.6,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 100
+    }
+   ],
+   "kaynak": "USDA FDC 174343 (SR Legacy: Lamb, New Zealand, imported, frozen, leg, whole (shank and sirloin), separable lean and fat, cooked, roasted); not: Yeni Zelanda kuzusu, yağlı-yağsız karışık"
+  },
+  {
+   "id": "kuzu_kiyma_cig",
+   "ad": "Kuzu kıyma (çiğ)",
+   "kategori": "et-tavuk",
+   "kcal": 282,
+   "protein": 16.6,
+   "karb": 0,
+   "yag": 23.4,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 100
+    }
+   ],
+   "kaynak": "USDA FDC 174370 (SR Legacy: Lamb, ground, raw)"
+  },
+  {
+   "id": "dana_ciger_pismis",
+   "ad": "Dana ciğer, pişmiş",
+   "kategori": "et-tavuk",
+   "kcal": 191,
+   "protein": 29.1,
+   "karb": 5.1,
+   "yag": 5.3,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 100
+    }
+   ],
+   "kaynak": "USDA FDC 168626 (SR Legacy: Beef, variety meats and by-products, liver, cooked, braised)"
+  },
+  {
+   "id": "dana_dil_haslanmis",
+   "ad": "Sığır dili, haşlanmış",
+   "kategori": "et-tavuk",
+   "kcal": 284,
+   "protein": 19.3,
+   "karb": 0,
+   "yag": 22.3,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 100
+    }
+   ],
+   "kaynak": "USDA FDC 170598 (SR Legacy: Beef, variety meats and by-products, tongue, cooked, simmered)"
+  },
+  {
+   "id": "sosis_dana",
+   "ad": "Sosis (sığır, ısıtılmış)",
+   "kategori": "et-tavuk",
+   "kcal": 322,
+   "protein": 11.7,
+   "karb": 2.7,
+   "yag": 29.4,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 45
+    }
+   ],
+   "kaynak": "USDA FDC 174614 (SR Legacy: Frankfurter, beef, heated)"
+  },
+  {
+   "id": "ton_konserve_su",
+   "ad": "Ton balığı (konserve, suda, süzülmüş)",
+   "kategori": "balik",
+   "kcal": 86,
+   "protein": 19.4,
+   "karb": 0,
+   "yag": 1,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 küçük kutu",
+     "gram": 110
+    }
+   ],
+   "kaynak": "USDA FDC 173709 (SR Legacy: Fish, tuna, light, canned in water, drained solids (Includes foods for USDA's Food Distribution Program))"
+  },
+  {
+   "id": "ton_taze_pismis",
+   "ad": "Ton balığı (taze, pişmiş)",
+   "kategori": "balik",
+   "kcal": 184,
+   "protein": 29.9,
+   "karb": 0,
+   "yag": 6.3,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 120
+    }
+   ],
+   "kaynak": "USDA FDC 173707 (SR Legacy: Fish, tuna, fresh, bluefin, cooked, dry heat)"
+  },
+  {
+   "id": "somon_pismis",
+   "ad": "Somon (çiftlik, pişmiş)",
+   "kategori": "balik",
+   "kcal": 206,
+   "protein": 22.1,
+   "karb": 0,
+   "yag": 12.4,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 fileto",
+     "gram": 140
+    }
+   ],
+   "kaynak": "USDA FDC 175168 (SR Legacy: Fish, salmon, Atlantic, farmed, cooked, dry heat)"
+  },
+  {
+   "id": "somon_konserve",
+   "ad": "Somon (konserve, süzülmüş)",
+   "kategori": "balik",
+   "kcal": 138,
+   "protein": 23.1,
+   "karb": 0,
+   "yag": 5,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 küçük kutu",
+     "gram": 110
+    }
+   ],
+   "kaynak": "USDA FDC 175175 (SR Legacy: Fish, salmon, pink, canned, drained solids)"
+  },
+  {
+   "id": "sardalya_konserve_yag",
+   "ad": "Sardalya (konserve, yağda, süzülmüş)",
+   "kategori": "balik",
+   "kcal": 208,
+   "protein": 24.6,
+   "karb": 0,
+   "yag": 11.5,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 küçük kutu",
+     "gram": 90
+    }
+   ],
+   "kaynak": "USDA FDC 175139 (SR Legacy: Fish, sardine, Atlantic, canned in oil, drained solids with bone)"
+  },
+  {
+   "id": "hamsi_konserve_yag",
+   "ad": "Hamsi / ançüez (konserve, yağda, süzülmüş)",
+   "kategori": "balik",
+   "kcal": 210,
+   "protein": 28.9,
+   "karb": 0,
+   "yag": 9.7,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 50
+    }
+   ],
+   "kaynak": "USDA FDC 174183 (SR Legacy: Fish, anchovy, european, canned in oil, drained solids)"
+  },
+  {
+   "id": "uskumru_pismis",
+   "ad": "Uskumru, pişmiş",
+   "kategori": "balik",
+   "kcal": 262,
+   "protein": 23.9,
+   "karb": 0,
+   "yag": 17.8,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 120
+    }
+   ],
+   "kaynak": "USDA FDC 175120 (SR Legacy: Fish, mackerel, Atlantic, cooked, dry heat)"
+  },
+  {
+   "id": "alabalik_pismis",
+   "ad": "Alabalık, pişmiş",
+   "kategori": "balik",
+   "kcal": 168,
+   "protein": 23.8,
+   "karb": 0,
+   "yag": 7.4,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 130
+    }
+   ],
+   "kaynak": "USDA FDC 173718 (SR Legacy: Fish, trout, rainbow, farmed, cooked, dry heat)"
+  },
+  {
+   "id": "levrek_pismis",
+   "ad": "Levrek, pişmiş",
+   "kategori": "balik",
+   "kcal": 124,
+   "protein": 23.6,
+   "karb": 0,
+   "yag": 2.6,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 130
+    }
+   ],
+   "kaynak": "USDA FDC 173694 (SR Legacy: Fish, sea bass, mixed species, cooked, dry heat); not: Deniz levreği (mixed species)"
+  },
+  {
+   "id": "morina_pismis",
+   "ad": "Morina, pişmiş",
+   "kategori": "balik",
+   "kcal": 105,
+   "protein": 22.8,
+   "karb": 0,
+   "yag": 0.9,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 130
+    }
+   ],
+   "kaynak": "USDA FDC 171956 (SR Legacy: Fish, cod, Atlantic, cooked, dry heat)"
+  },
+  {
+   "id": "sazan_pismis",
+   "ad": "Sazan, pişmiş",
+   "kategori": "balik",
+   "kcal": 162,
+   "protein": 22.9,
+   "karb": 0,
+   "yag": 7.2,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 130
+    }
+   ],
+   "kaynak": "USDA FDC 174185 (SR Legacy: Fish, carp, cooked, dry heat)"
+  },
+  {
+   "id": "karides_haslanmis",
+   "ad": "Karides, haşlanmış",
+   "kategori": "balik",
+   "kcal": 119,
+   "protein": 22.8,
+   "karb": 1.5,
+   "yag": 1.7,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 100
+    }
+   ],
+   "kaynak": "USDA FDC 171971 (SR Legacy: Crustaceans, shrimp, mixed species, cooked, moist heat (may contain additives to retain moisture))"
+  },
+  {
+   "id": "midye_haslanmis",
+   "ad": "Midye, haşlanmış",
+   "kategori": "balik",
+   "kcal": 172,
+   "protein": 23.8,
+   "karb": 7.4,
+   "yag": 4.5,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 12
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 100
+    }
+   ],
+   "kaynak": "USDA FDC 174217 (SR Legacy: Mollusks, mussel, blue, cooked, moist heat)"
+  },
+  {
+   "id": "kalamar_tava",
+   "ad": "Kalamar, tava (unlu)",
+   "kategori": "balik",
+   "kcal": 175,
+   "protein": 17.9,
+   "karb": 7.8,
+   "yag": 7.5,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 120
+    }
+   ],
+   "kaynak": "USDA FDC 171982 (SR Legacy: Mollusks, squid, mixed species, cooked, fried)"
+  },
+  {
+   "id": "domates",
+   "ad": "Domates",
+   "kategori": "sebze",
+   "kcal": 18,
+   "protein": 0.9,
+   "karb": 3.9,
+   "yag": 0.2,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 orta boy",
+     "gram": 120
+    }
+   ],
+   "kaynak": "USDA FDC 170457 (SR Legacy: Tomatoes, red, ripe, raw, year round average)"
+  },
+  {
+   "id": "salatalik",
+   "ad": "Salatalık",
+   "kategori": "sebze",
+   "kcal": 15,
+   "protein": 0.7,
+   "karb": 3.6,
+   "yag": 0.1,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 orta boy",
+     "gram": 120
+    }
+   ],
+   "kaynak": "USDA FDC 168409 (SR Legacy: Cucumber, with peel, raw)"
+  },
+  {
+   "id": "biber_yesil_dolma",
+   "ad": "Yeşil biber (dolmalık)",
+   "kategori": "sebze",
+   "kcal": 20,
+   "protein": 0.9,
+   "karb": 4.6,
+   "yag": 0.2,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 120
+    }
+   ],
+   "kaynak": "USDA FDC 170427 (SR Legacy: Peppers, sweet, green, raw)"
+  },
+  {
+   "id": "biber_kirmizi",
+   "ad": "Kırmızı biber (dolmalık)",
+   "kategori": "sebze",
+   "kcal": 26,
+   "protein": 1,
+   "karb": 6,
+   "yag": 0.3,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 120
+    }
+   ],
+   "kaynak": "USDA FDC 170108 (SR Legacy: Peppers, sweet, red, raw)"
+  },
+  {
+   "id": "biber_aci_yesil",
+   "ad": "Acı yeşil biber",
+   "kategori": "sebze",
+   "kcal": 40,
+   "protein": 2,
+   "karb": 9.5,
+   "yag": 0.2,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 15
+    }
+   ],
+   "kaynak": "USDA FDC 170497 (SR Legacy: Peppers, hot chili, green, raw)"
+  },
+  {
+   "id": "sogan",
+   "ad": "Soğan (kuru)",
+   "kategori": "sebze",
+   "kcal": 40,
+   "protein": 1.1,
+   "karb": 9.3,
+   "yag": 0.1,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 orta boy",
+     "gram": 110
+    }
+   ],
+   "kaynak": "USDA FDC 170000 (SR Legacy: Onions, raw)"
+  },
+  {
+   "id": "sarimsak",
+   "ad": "Sarımsak",
+   "kategori": "sebze",
+   "kcal": 149,
+   "protein": 6.4,
+   "karb": 33.1,
+   "yag": 0.5,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 diş",
+     "gram": 3
+    }
+   ],
+   "kaynak": "USDA FDC 169230 (SR Legacy: Garlic, raw)"
+  },
+  {
+   "id": "patates_haslanmis",
+   "ad": "Patates, haşlanmış (kabuklu)",
+   "kategori": "sebze",
+   "kcal": 87,
+   "protein": 1.9,
+   "karb": 20.1,
+   "yag": 0.1,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 orta boy",
+     "gram": 150
+    }
+   ],
+   "kaynak": "USDA FDC 170438 (SR Legacy: Potatoes, boiled, cooked in skin, flesh, without salt)"
+  },
+  {
+   "id": "patates_firin",
+   "ad": "Patates, fırında",
+   "kategori": "sebze",
+   "kcal": 93,
+   "protein": 2.5,
+   "karb": 21.2,
+   "yag": 0.1,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 orta boy",
+     "gram": 170
+    }
+   ],
+   "kaynak": "USDA FDC 170093 (SR Legacy: Potatoes, baked, flesh and skin, without salt)"
+  },
+  {
+   "id": "patates_kizartma_firin",
+   "ad": "Patates kızartması (dondurulmuş, fırında)",
+   "kategori": "sebze",
+   "kcal": 158,
+   "protein": 2.8,
+   "karb": 25.6,
+   "yag": 5.5,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 100
+    }
+   ],
+   "kaynak": "USDA FDC 169264 (SR Legacy: Potatoes, french fried, all types, salt added in processing, frozen, home-prepared, oven heated)"
+  },
+  {
+   "id": "tatli_patates_firin",
+   "ad": "Tatlı patates, fırında",
+   "kategori": "sebze",
+   "kcal": 90,
+   "protein": 2,
+   "karb": 20.7,
+   "yag": 0.2,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 orta boy",
+     "gram": 130
+    }
+   ],
+   "kaynak": "USDA FDC 168483 (SR Legacy: Sweet potato, cooked, baked in skin, flesh, without salt)"
+  },
+  {
+   "id": "havuc",
+   "ad": "Havuç",
+   "kategori": "sebze",
+   "kcal": 41,
+   "protein": 0.9,
+   "karb": 9.6,
+   "yag": 0.2,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 orta boy",
+     "gram": 60
+    }
+   ],
+   "kaynak": "USDA FDC 170393 (SR Legacy: Carrots, raw)"
+  },
+  {
+   "id": "patlican_cig",
+   "ad": "Patlıcan (çiğ)",
+   "kategori": "sebze",
+   "kcal": 25,
+   "protein": 1,
+   "karb": 5.9,
+   "yag": 0.2,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 orta boy",
+     "gram": 250
+    }
+   ],
+   "kaynak": "USDA FDC 169228 (SR Legacy: Eggplant, raw)"
+  },
+  {
+   "id": "patlican_haslanmis",
+   "ad": "Patlıcan, haşlanmış",
+   "kategori": "sebze",
+   "kcal": 35,
+   "protein": 0.8,
+   "karb": 8.7,
+   "yag": 0.2,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 100
+    }
+   ],
+   "kaynak": "USDA FDC 169229 (SR Legacy: Eggplant, cooked, boiled, drained, without salt)"
+  },
+  {
+   "id": "kabak",
+   "ad": "Kabak (sakız kabağı)",
+   "kategori": "sebze",
+   "kcal": 17,
+   "protein": 1.2,
+   "karb": 3.1,
+   "yag": 0.3,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 orta boy",
+     "gram": 200
+    }
+   ],
+   "kaynak": "USDA FDC 169291 (SR Legacy: Squash, summer, zucchini, includes skin, raw)"
+  },
+  {
+   "id": "marul",
+   "ad": "Marul (romaine)",
+   "kategori": "sebze",
+   "kcal": 17,
+   "protein": 1.2,
+   "karb": 3.3,
+   "yag": 0.3,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kase",
+     "gram": 50
+    }
+   ],
+   "kaynak": "USDA FDC 169247 (SR Legacy: Lettuce, cos or romaine, raw)"
+  },
+  {
+   "id": "roka",
+   "ad": "Roka",
+   "kategori": "sebze",
+   "kcal": 25,
+   "protein": 2.6,
+   "karb": 3.7,
+   "yag": 0.7,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kase",
+     "gram": 20
+    }
+   ],
+   "kaynak": "USDA FDC 169387 (SR Legacy: Arugula, raw)"
+  },
+  {
+   "id": "ispanak_cig",
+   "ad": "Ispanak (çiğ)",
+   "kategori": "sebze",
+   "kcal": 23,
+   "protein": 2.9,
+   "karb": 3.6,
+   "yag": 0.4,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kase",
+     "gram": 30
+    }
+   ],
+   "kaynak": "USDA FDC 168462 (SR Legacy: Spinach, raw)"
+  },
+  {
+   "id": "ispanak_haslanmis",
+   "ad": "Ispanak, haşlanmış",
+   "kategori": "sebze",
+   "kcal": 23,
+   "protein": 3,
+   "karb": 3.8,
+   "yag": 0.3,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 100
+    }
+   ],
+   "kaynak": "USDA FDC 168463 (SR Legacy: Spinach, cooked, boiled, drained, without salt)"
+  },
+  {
+   "id": "lahana_beyaz",
+   "ad": "Beyaz lahana",
+   "kategori": "sebze",
+   "kcal": 25,
+   "protein": 1.3,
+   "karb": 5.8,
+   "yag": 0.1,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kase",
+     "gram": 70
+    }
+   ],
+   "kaynak": "USDA FDC 169975 (SR Legacy: Cabbage, raw)"
+  },
+  {
+   "id": "karnabahar",
+   "ad": "Karnabahar",
+   "kategori": "sebze",
+   "kcal": 25,
+   "protein": 1.9,
+   "karb": 5,
+   "yag": 0.3,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kase",
+     "gram": 100
+    }
+   ],
+   "kaynak": "USDA FDC 169986 (SR Legacy: Cauliflower, raw)"
+  },
+  {
+   "id": "brokoli",
+   "ad": "Brokoli",
+   "kategori": "sebze",
+   "kcal": 34,
+   "protein": 2.8,
+   "karb": 6.6,
+   "yag": 0.4,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kase",
+     "gram": 90
+    }
+   ],
+   "kaynak": "USDA FDC 170379 (SR Legacy: Broccoli, raw)"
+  },
+  {
+   "id": "mantar_beyaz",
+   "ad": "Mantar (beyaz, çiğ)",
+   "kategori": "sebze",
+   "kcal": 22,
+   "protein": 3.1,
+   "karb": 3.3,
+   "yag": 0.3,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kase",
+     "gram": 70
+    }
+   ],
+   "kaynak": "USDA FDC 169251 (SR Legacy: Mushrooms, white, raw)"
+  },
+  {
+   "id": "maydanoz",
+   "ad": "Maydanoz",
+   "kategori": "sebze",
+   "kcal": 36,
+   "protein": 3,
+   "karb": 6.3,
+   "yag": 0.8,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 4
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1 demet",
+     "gram": 60
+    }
+   ],
+   "kaynak": "USDA FDC 170416 (SR Legacy: Parsley, fresh)"
+  },
+  {
+   "id": "dereotu",
+   "ad": "Dereotu",
+   "kategori": "sebze",
+   "kcal": 43,
+   "protein": 3.5,
+   "karb": 7,
+   "yag": 1.1,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 3
+    }
+   ],
+   "kaynak": "USDA FDC 172233 (SR Legacy: Dill weed, fresh)"
+  },
+  {
+   "id": "nane_taze",
+   "ad": "Nane (taze)",
+   "kategori": "sebze",
+   "kcal": 44,
+   "protein": 3.3,
+   "karb": 8.4,
+   "yag": 0.7,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 3
+    }
+   ],
+   "kaynak": "USDA FDC 173475 (SR Legacy: Spearmint, fresh)"
+  },
+  {
+   "id": "bamya",
+   "ad": "Bamya (çiğ)",
+   "kategori": "sebze",
+   "kcal": 33,
+   "protein": 1.9,
+   "karb": 7.5,
+   "yag": 0.2,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 100
+    }
+   ],
+   "kaynak": "USDA FDC 169260 (SR Legacy: Okra, raw)"
+  },
+  {
+   "id": "pirasa_cig",
+   "ad": "Pırasa (çiğ)",
+   "kategori": "sebze",
+   "kcal": 61,
+   "protein": 1.5,
+   "karb": 14.2,
+   "yag": 0.3,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 orta boy",
+     "gram": 90
+    }
+   ],
+   "kaynak": "USDA FDC 169246 (SR Legacy: Leeks, (bulb and lower leaf-portion), raw)"
+  },
+  {
+   "id": "kereviz_sap",
+   "ad": "Kereviz sapı",
+   "kategori": "sebze",
+   "kcal": 14,
+   "protein": 0.7,
+   "karb": 3,
+   "yag": 0.2,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 sap",
+     "gram": 40
+    }
+   ],
+   "kaynak": "USDA FDC 169988 (SR Legacy: Celery, raw)"
+  },
+  {
+   "id": "turp",
+   "ad": "Turp",
+   "kategori": "sebze",
+   "kcal": 16,
+   "protein": 0.7,
+   "karb": 3.4,
+   "yag": 0.1,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 10
+    }
+   ],
+   "kaynak": "USDA FDC 169276 (SR Legacy: Radishes, raw)"
+  },
+  {
+   "id": "pancar",
+   "ad": "Pancar (çiğ)",
+   "kategori": "sebze",
+   "kcal": 43,
+   "protein": 1.6,
+   "karb": 9.6,
+   "yag": 0.2,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 orta boy",
+     "gram": 80
+    }
+   ],
+   "kaynak": "USDA FDC 169145 (SR Legacy: Beets, raw)"
+  },
+  {
+   "id": "misir_haslanmis",
+   "ad": "Mısır (tatlı, haşlanmış)",
+   "kategori": "sebze",
+   "kcal": 96,
+   "protein": 3.4,
+   "karb": 21,
+   "yag": 1.5,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 koçan (taneleri)",
+     "gram": 100
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 10
+    }
+   ],
+   "kaynak": "USDA FDC 169999 (SR Legacy: Corn, sweet, yellow, cooked, boiled, drained, without salt)"
+  },
+  {
+   "id": "bal_kabagi",
+   "ad": "Bal kabağı (çiğ)",
+   "kategori": "sebze",
+   "kcal": 26,
+   "protein": 1,
+   "karb": 6.5,
+   "yag": 0.1,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 dilim",
+     "gram": 150
+    }
+   ],
+   "kaynak": "USDA FDC 168448 (SR Legacy: Pumpkin, raw)"
+  },
+  {
+   "id": "enginar_haslanmis",
+   "ad": "Enginar, haşlanmış",
+   "kategori": "sebze",
+   "kcal": 53,
+   "protein": 2.9,
+   "karb": 12,
+   "yag": 0.3,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 120
+    }
+   ],
+   "kaynak": "USDA FDC 168386 (SR Legacy: Artichokes, (globe or french), cooked, boiled, drained, without salt)"
+  },
+  {
+   "id": "bezelye_cig",
+   "ad": "Bezelye (taze, çiğ)",
+   "kategori": "sebze",
+   "kcal": 81,
+   "protein": 5.4,
+   "karb": 14.5,
+   "yag": 0.4,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 10
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1 kase",
+     "gram": 100
+    }
+   ],
+   "kaynak": "USDA FDC 170419 (SR Legacy: Peas, green, raw)"
+  },
+  {
+   "id": "taze_fasulye_cig",
+   "ad": "Taze fasulye (çiğ)",
+   "kategori": "sebze",
+   "kcal": 31,
+   "protein": 1.8,
+   "karb": 7,
+   "yag": 0.2,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 100
+    }
+   ],
+   "kaynak": "USDA FDC 169961 (SR Legacy: Beans, snap, green, raw)"
+  },
+  {
+   "id": "asma_yapragi_konserve",
+   "ad": "Asma yaprağı (konserve)",
+   "kategori": "sebze",
+   "kcal": 69,
+   "protein": 4.3,
+   "karb": 11.7,
+   "yag": 2,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 yaprak",
+     "gram": 5
+    }
+   ],
+   "kaynak": "USDA FDC 169393 (SR Legacy: Grape leaves, canned)"
+  },
+  {
+   "id": "salatalik_tursusu",
+   "ad": "Salatalık turşusu",
+   "kategori": "sebze",
+   "kcal": 12,
+   "protein": 0.5,
+   "karb": 2.4,
+   "yag": 0.3,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 35
+    }
+   ],
+   "kaynak": "USDA FDC 168558 (SR Legacy: Pickles, cucumber, dill or kosher dill)"
+  },
+  {
+   "id": "lahana_tursusu",
+   "ad": "Lahana turşusu",
+   "kategori": "sebze",
+   "kcal": 19,
+   "protein": 0.9,
+   "karb": 4.3,
+   "yag": 0.1,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 50
+    }
+   ],
+   "kaynak": "USDA FDC 169279 (SR Legacy: Sauerkraut, canned, solids and liquids)"
+  },
+  {
+   "id": "domates_salcasi",
+   "ad": "Domates salçası",
+   "kategori": "yag-sos",
+   "kcal": 82,
+   "protein": 4.3,
+   "karb": 18.9,
+   "yag": 0.5,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 16
+    }
+   ],
+   "kaynak": "USDA FDC 170459 (SR Legacy: Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program))"
+  },
+  {
+   "id": "elma",
+   "ad": "Elma",
+   "kategori": "meyve",
+   "kcal": 52,
+   "protein": 0.3,
+   "karb": 13.8,
+   "yag": 0.2,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 orta boy",
+     "gram": 180
+    }
+   ],
+   "kaynak": "USDA FDC 171688 (SR Legacy: Apples, raw, with skin (Includes foods for USDA's Food Distribution Program))"
+  },
+  {
+   "id": "muz",
+   "ad": "Muz",
+   "kategori": "meyve",
+   "kcal": 89,
+   "protein": 1.1,
+   "karb": 22.8,
+   "yag": 0.3,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 orta boy",
+     "gram": 118
+    }
+   ],
+   "kaynak": "USDA FDC 173944 (SR Legacy: Bananas, raw)"
+  },
+  {
+   "id": "portakal",
+   "ad": "Portakal",
+   "kategori": "meyve",
+   "kcal": 47,
+   "protein": 0.9,
+   "karb": 11.8,
+   "yag": 0.1,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 orta boy",
+     "gram": 180
+    }
+   ],
+   "kaynak": "USDA FDC 169097 (SR Legacy: Oranges, raw, all commercial varieties)"
+  },
+  {
+   "id": "mandalina",
+   "ad": "Mandalina",
+   "kategori": "meyve",
+   "kcal": 53,
+   "protein": 0.8,
+   "karb": 13.3,
+   "yag": 0.3,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 80
+    }
+   ],
+   "kaynak": "USDA FDC 169105 (SR Legacy: Tangerines, (mandarin oranges), raw)"
+  },
+  {
+   "id": "uzum",
+   "ad": "Üzüm",
+   "kategori": "meyve",
+   "kcal": 69,
+   "protein": 0.7,
+   "karb": 18.1,
+   "yag": 0.2,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 küçük salkım",
+     "gram": 100
+    }
+   ],
+   "kaynak": "USDA FDC 174683 (SR Legacy: Grapes, red or green (European type, such as Thompson seedless), raw)"
+  },
+  {
+   "id": "cilek",
+   "ad": "Çilek",
+   "kategori": "meyve",
+   "kcal": 32,
+   "protein": 0.7,
+   "karb": 7.7,
+   "yag": 0.3,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kase",
+     "gram": 150
+    },
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 12
+    }
+   ],
+   "kaynak": "USDA FDC 167762 (SR Legacy: Strawberries, raw)"
+  },
+  {
+   "id": "karpuz",
+   "ad": "Karpuz",
+   "kategori": "meyve",
+   "kcal": 30,
+   "protein": 0.6,
+   "karb": 7.6,
+   "yag": 0.2,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 dilim",
+     "gram": 300
+    }
+   ],
+   "kaynak": "USDA FDC 167765 (SR Legacy: Watermelon, raw)"
+  },
+  {
+   "id": "kavun",
+   "ad": "Kavun (kantalup)",
+   "kategori": "meyve",
+   "kcal": 34,
+   "protein": 0.8,
+   "karb": 8.2,
+   "yag": 0.2,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 dilim",
+     "gram": 150
+    }
+   ],
+   "kaynak": "USDA FDC 169092 (SR Legacy: Melons, cantaloupe, raw)"
+  },
+  {
+   "id": "seftali",
+   "ad": "Şeftali",
+   "kategori": "meyve",
+   "kcal": 39,
+   "protein": 0.9,
+   "karb": 9.5,
+   "yag": 0.3,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 orta boy",
+     "gram": 150
+    }
+   ],
+   "kaynak": "USDA FDC 169928 (SR Legacy: Peaches, yellow, raw)"
+  },
+  {
+   "id": "kayisi_taze",
+   "ad": "Kayısı (taze)",
+   "kategori": "meyve",
+   "kcal": 48,
+   "protein": 1.4,
+   "karb": 11.1,
+   "yag": 0.4,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 35
+    }
+   ],
+   "kaynak": "USDA FDC 171697 (SR Legacy: Apricots, raw)"
+  },
+  {
+   "id": "kiraz",
+   "ad": "Kiraz",
+   "kategori": "meyve",
+   "kcal": 63,
+   "protein": 1.1,
+   "karb": 16,
+   "yag": 0.2,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 avuç (10 adet)",
+     "gram": 80
+    }
+   ],
+   "kaynak": "USDA FDC 171719 (SR Legacy: Cherries, sweet, raw)"
+  },
+  {
+   "id": "erik",
+   "ad": "Erik",
+   "kategori": "meyve",
+   "kcal": 46,
+   "protein": 0.7,
+   "karb": 11.4,
+   "yag": 0.3,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 66
+    }
+   ],
+   "kaynak": "USDA FDC 169949 (SR Legacy: Plums, raw)"
+  },
+  {
+   "id": "armut",
+   "ad": "Armut",
+   "kategori": "meyve",
+   "kcal": 57,
+   "protein": 0.4,
+   "karb": 15.2,
+   "yag": 0.1,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 orta boy",
+     "gram": 180
+    }
+   ],
+   "kaynak": "USDA FDC 169118 (SR Legacy: Pears, raw)"
+  },
+  {
+   "id": "incir_taze",
+   "ad": "İncir (taze)",
+   "kategori": "meyve",
+   "kcal": 74,
+   "protein": 0.8,
+   "karb": 19.2,
+   "yag": 0.3,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 50
+    }
+   ],
+   "kaynak": "USDA FDC 173021 (SR Legacy: Figs, raw)"
+  },
+  {
+   "id": "nar",
+   "ad": "Nar (taneleri)",
+   "kategori": "meyve",
+   "kcal": 83,
+   "protein": 1.7,
+   "karb": 18.7,
+   "yag": 1.2,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 10
+    }
+   ],
+   "kaynak": "USDA FDC 169134 (SR Legacy: Pomegranates, raw)"
+  },
+  {
+   "id": "limon",
+   "ad": "Limon (kabuksuz)",
+   "kategori": "meyve",
+   "kcal": 29,
+   "protein": 1.1,
+   "karb": 9.3,
+   "yag": 0.3,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 60
+    }
+   ],
+   "kaynak": "USDA FDC 167746 (SR Legacy: Lemons, raw, without peel)"
+  },
+  {
+   "id": "greyfurt",
+   "ad": "Greyfurt",
+   "kategori": "meyve",
+   "kcal": 32,
+   "protein": 0.6,
+   "karb": 8.1,
+   "yag": 0.1,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1/2 adet",
+     "gram": 120
+    }
+   ],
+   "kaynak": "USDA FDC 173033 (SR Legacy: Grapefruit, raw, pink and red and white, all areas)"
+  },
+  {
+   "id": "kivi",
+   "ad": "Kivi",
+   "kategori": "meyve",
+   "kcal": 61,
+   "protein": 1.1,
+   "karb": 14.7,
+   "yag": 0.5,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 70
+    }
+   ],
+   "kaynak": "USDA FDC 168153 (SR Legacy: Kiwifruit, green, raw)"
+  },
+  {
+   "id": "ananas",
+   "ad": "Ananas",
+   "kategori": "meyve",
+   "kcal": 50,
+   "protein": 0.5,
+   "karb": 13.1,
+   "yag": 0.1,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 dilim",
+     "gram": 80
+    }
+   ],
+   "kaynak": "USDA FDC 169124 (SR Legacy: Pineapple, raw, all varieties)"
+  },
+  {
+   "id": "dut",
+   "ad": "Dut",
+   "kategori": "meyve",
+   "kcal": 43,
+   "protein": 1.4,
+   "karb": 9.8,
+   "yag": 0.4,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 avuç",
+     "gram": 40
+    }
+   ],
+   "kaynak": "USDA FDC 169913 (SR Legacy: Mulberries, raw)"
+  },
+  {
+   "id": "bogurtlen",
+   "ad": "Böğürtlen",
+   "kategori": "meyve",
+   "kcal": 43,
+   "protein": 1.4,
+   "karb": 9.6,
+   "yag": 0.5,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 avuç",
+     "gram": 50
+    }
+   ],
+   "kaynak": "USDA FDC 173946 (SR Legacy: Blackberries, raw)"
+  },
+  {
+   "id": "yaban_mersini",
+   "ad": "Yaban mersini",
+   "kategori": "meyve",
+   "kcal": 57,
+   "protein": 0.7,
+   "karb": 14.5,
+   "yag": 0.3,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 avuç",
+     "gram": 50
+    }
+   ],
+   "kaynak": "USDA FDC 171711 (SR Legacy: Blueberries, raw)"
+  },
+  {
+   "id": "avokado",
+   "ad": "Avokado",
+   "kategori": "meyve",
+   "kcal": 160,
+   "protein": 2,
+   "karb": 8.5,
+   "yag": 14.7,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1/2 adet",
+     "gram": 70
+    }
+   ],
+   "kaynak": "USDA FDC 171705 (SR Legacy: Avocados, raw, all commercial varieties)"
+  },
+  {
+   "id": "hurma_medjool",
+   "ad": "Hurma (Medjool)",
+   "kategori": "meyve",
+   "kcal": 277,
+   "protein": 1.8,
+   "karb": 75,
+   "yag": 0.2,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 24
+    }
+   ],
+   "kaynak": "USDA FDC 168191 (SR Legacy: Dates, medjool)"
+  },
+  {
+   "id": "uzum_kurusu",
+   "ad": "Kuru üzüm",
+   "kategori": "meyve",
+   "kcal": 299,
+   "protein": 3.3,
+   "karb": 79.3,
+   "yag": 0.3,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 10
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1 avuç",
+     "gram": 30
+    }
+   ],
+   "kaynak": "USDA FDC 168165 (SR Legacy: Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program))"
+  },
+  {
+   "id": "kayisi_kurusu",
+   "ad": "Kuru kayısı",
+   "kategori": "meyve",
+   "kcal": 241,
+   "protein": 3.4,
+   "karb": 62.6,
+   "yag": 0.5,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 8
+    }
+   ],
+   "kaynak": "USDA FDC 173941 (SR Legacy: Apricots, dried, sulfured, uncooked)"
+  },
+  {
+   "id": "incir_kurusu",
+   "ad": "Kuru incir",
+   "kategori": "meyve",
+   "kcal": 249,
+   "protein": 3.3,
+   "karb": 63.9,
+   "yag": 0.9,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 20
+    }
+   ],
+   "kaynak": "USDA FDC 174665 (SR Legacy: Figs, dried, uncooked)"
+  },
+  {
+   "id": "erik_kurusu",
+   "ad": "Kuru erik",
+   "kategori": "meyve",
+   "kcal": 240,
+   "protein": 2.2,
+   "karb": 63.9,
+   "yag": 0.4,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 9
+    }
+   ],
+   "kaynak": "USDA FDC 168162 (SR Legacy: Plums, dried (prunes), uncooked)"
+  },
+  {
+   "id": "badem",
+   "ad": "Badem",
+   "kategori": "kuruyemis",
+   "kcal": 579,
+   "protein": 21.2,
+   "karb": 21.6,
+   "yag": 49.9,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 1.2
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1 avuç",
+     "gram": 30
+    }
+   ],
+   "kaynak": "USDA FDC 170567 (SR Legacy: Nuts, almonds)"
+  },
+  {
+   "id": "findik",
+   "ad": "Fındık",
+   "kategori": "kuruyemis",
+   "kcal": 628,
+   "protein": 15,
+   "karb": 16.7,
+   "yag": 60.8,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 1.2
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1 avuç",
+     "gram": 30
+    }
+   ],
+   "kaynak": "USDA FDC 170581 (SR Legacy: Nuts, hazelnuts or filberts)"
+  },
+  {
+   "id": "ceviz",
+   "ad": "Ceviz (iç)",
+   "kategori": "kuruyemis",
+   "kcal": 654,
+   "protein": 15.2,
+   "karb": 13.7,
+   "yag": 65.2,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet (yarım iç)",
+     "gram": 4
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1 avuç",
+     "gram": 30
+    }
+   ],
+   "kaynak": "USDA FDC 170187 (SR Legacy: Nuts, walnuts, english)"
+  },
+  {
+   "id": "antep_fistigi",
+   "ad": "Antep fıstığı (çiğ)",
+   "kategori": "kuruyemis",
+   "kcal": 560,
+   "protein": 20.2,
+   "karb": 27.2,
+   "yag": 45.3,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 avuç",
+     "gram": 30
+    }
+   ],
+   "kaynak": "USDA FDC 170184 (SR Legacy: Nuts, pistachio nuts, raw)"
+  },
+  {
+   "id": "kaju",
+   "ad": "Kaju",
+   "kategori": "kuruyemis",
+   "kcal": 553,
+   "protein": 18.2,
+   "karb": 30.2,
+   "yag": 43.9,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 avuç",
+     "gram": 30
+    }
+   ],
+   "kaynak": "USDA FDC 170162 (SR Legacy: Nuts, cashew nuts, raw)"
+  },
+  {
+   "id": "aycekirdegi_ici",
+   "ad": "Ay çekirdeği (iç)",
+   "kategori": "kuruyemis",
+   "kcal": 584,
+   "protein": 20.8,
+   "karb": 20,
+   "yag": 51.5,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 9
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1 avuç",
+     "gram": 30
+    }
+   ],
+   "kaynak": "USDA FDC 170562 (SR Legacy: Seeds, sunflower seed kernels, dried)"
+  },
+  {
+   "id": "kabak_cekirdegi_ici",
+   "ad": "Kabak çekirdeği (iç)",
+   "kategori": "kuruyemis",
+   "kcal": 559,
+   "protein": 30.2,
+   "karb": 10.7,
+   "yag": 49.1,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 avuç",
+     "gram": 30
+    }
+   ],
+   "kaynak": "USDA FDC 170556 (SR Legacy: Seeds, pumpkin and squash seed kernels, dried)"
+  },
+  {
+   "id": "yer_fistigi_kavrulmus",
+   "ad": "Yer fıstığı (kavrulmuş, tuzsuz)",
+   "kategori": "kuruyemis",
+   "kcal": 587,
+   "protein": 24.4,
+   "karb": 21.3,
+   "yag": 49.7,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 avuç",
+     "gram": 30
+    }
+   ],
+   "kaynak": "USDA FDC 173806 (SR Legacy: Peanuts, all types, dry-roasted, without salt)"
+  },
+  {
+   "id": "kestane_haslanmis",
+   "ad": "Kestane, haşlanmış",
+   "kategori": "kuruyemis",
+   "kcal": 131,
+   "protein": 2,
+   "karb": 27.8,
+   "yag": 1.4,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 12
+    }
+   ],
+   "kaynak": "USDA FDC 170168 (SR Legacy: Nuts, chestnuts, european, boiled and steamed)"
+  },
+  {
+   "id": "susam",
+   "ad": "Susam",
+   "kategori": "kuruyemis",
+   "kcal": 573,
+   "protein": 17.7,
+   "karb": 23.5,
+   "yag": 49.7,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 9
+    }
+   ],
+   "kaynak": "USDA FDC 170150 (SR Legacy: Seeds, sesame seeds, whole, dried)"
+  },
+  {
+   "id": "keten_tohumu",
+   "ad": "Keten tohumu",
+   "kategori": "kuruyemis",
+   "kcal": 534,
+   "protein": 18.3,
+   "karb": 28.9,
+   "yag": 42.2,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 10
+    }
+   ],
+   "kaynak": "USDA FDC 169414 (SR Legacy: Seeds, flaxseed)"
+  },
+  {
+   "id": "tahin",
+   "ad": "Tahin",
+   "kategori": "kuruyemis",
+   "kcal": 570,
+   "protein": 17.8,
+   "karb": 26.2,
+   "yag": 48,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 15
+    }
+   ],
+   "kaynak": "USDA FDC 169410 (SR Legacy: Seeds, sesame butter, tahini, from raw and stone ground kernels)"
+  },
+  {
+   "id": "fistik_ezmesi",
+   "ad": "Fıstık ezmesi (sade)",
+   "kategori": "kuruyemis",
+   "kcal": 598,
+   "protein": 22.2,
+   "karb": 22.3,
+   "yag": 51.4,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 16
+    }
+   ],
+   "kaynak": "USDA FDC 172470 (SR Legacy: Peanut butter, smooth style, without salt)"
+  },
+  {
+   "id": "zeytinyagi",
+   "ad": "Zeytinyağı",
+   "kategori": "yag-sos",
+   "kcal": 884,
+   "protein": 0,
+   "karb": 0,
+   "yag": 100,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 13.5
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1 tatlı kaşığı",
+     "gram": 5
+    }
+   ],
+   "kaynak": "USDA FDC 171413 (SR Legacy: Oil, olive, salad or cooking)"
+  },
+  {
+   "id": "aycicek_yagi",
+   "ad": "Ayçiçek yağı",
+   "kategori": "yag-sos",
+   "kcal": 884,
+   "protein": 0,
+   "karb": 0,
+   "yag": 100,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 13.5
+    }
+   ],
+   "kaynak": "USDA FDC 171017 (SR Legacy: Oil, sunflower, linoleic (less than 60%))"
+  },
+  {
+   "id": "margarin",
+   "ad": "Margarin",
+   "kategori": "yag-sos",
+   "kcal": 719,
+   "protein": 0.9,
+   "karb": 0.9,
+   "yag": 80.5,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 14
+    }
+   ],
+   "kaynak": "USDA FDC 171018 (SR Legacy: Margarine, regular, hard, soybean (hydrogenated))"
+  },
+  {
+   "id": "ketcap",
+   "ad": "Ketçap",
+   "kategori": "yag-sos",
+   "kcal": 101,
+   "protein": 1,
+   "karb": 27.4,
+   "yag": 0.1,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 17
+    }
+   ],
+   "kaynak": "USDA FDC 168556 (SR Legacy: Catsup)"
+  },
+  {
+   "id": "hardal",
+   "ad": "Hardal",
+   "kategori": "yag-sos",
+   "kcal": 60,
+   "protein": 3.7,
+   "karb": 5.8,
+   "yag": 3.3,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 tatlı kaşığı",
+     "gram": 5
+    }
+   ],
+   "kaynak": "USDA FDC 172234 (SR Legacy: Mustard, prepared, yellow)"
+  },
+  {
+   "id": "sirke_elma",
+   "ad": "Elma sirkesi",
+   "kategori": "yag-sos",
+   "kcal": 21,
+   "protein": 0,
+   "karb": 0.9,
+   "yag": 0,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 15
+    }
+   ],
+   "kaynak": "USDA FDC 173469 (SR Legacy: Vinegar, cider)"
+  },
+  {
+   "id": "makarna_sosu_domates",
+   "ad": "Makarna sosu (domatesli, hazır)",
+   "kategori": "yag-sos",
+   "kcal": 50,
+   "protein": 1.4,
+   "karb": 7.4,
+   "yag": 1.6,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 125
+    }
+   ],
+   "kaynak": "USDA FDC 171192 (SR Legacy: Sauce, pasta, spaghetti/marinara, ready-to-serve)"
+  },
+  {
+   "id": "zeytin_siyah",
+   "ad": "Siyah zeytin",
+   "kategori": "kahvalti",
+   "kcal": 116,
+   "protein": 0.8,
+   "karb": 6,
+   "yag": 10.9,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 4
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "10 adet",
+     "gram": 40
+    }
+   ],
+   "kaynak": "USDA FDC 169094 (SR Legacy: Olives, ripe, canned (small-extra large))"
+  },
+  {
+   "id": "zeytin_yesil",
+   "ad": "Yeşil zeytin",
+   "kategori": "kahvalti",
+   "kcal": 145,
+   "protein": 1,
+   "karb": 3.8,
+   "yag": 15.3,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 4
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "10 adet",
+     "gram": 40
+    }
+   ],
+   "kaynak": "USDA FDC 169096 (SR Legacy: Olives, pickled, canned or bottled, green)"
+  },
+  {
+   "id": "bal",
+   "ad": "Bal",
+   "kategori": "kahvalti",
+   "kcal": 304,
+   "protein": 0.3,
+   "karb": 82.4,
+   "yag": 0,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 21
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1 tatlı kaşığı",
+     "gram": 7
+    }
+   ],
+   "kaynak": "USDA FDC 169640 (SR Legacy: Honey)"
+  },
+  {
+   "id": "recel",
+   "ad": "Reçel",
+   "kategori": "kahvalti",
+   "kcal": 278,
+   "protein": 0.4,
+   "karb": 68.9,
+   "yag": 0.1,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 20
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1 tatlı kaşığı",
+     "gram": 7
+    }
+   ],
+   "kaynak": "USDA FDC 169641 (SR Legacy: Jams and preserves)"
+  },
+  {
+   "id": "seker",
+   "ad": "Şeker (toz)",
+   "kategori": "tatli",
+   "kcal": 387,
+   "protein": 0,
+   "karb": 100,
+   "yag": 0,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 çay kaşığı",
+     "gram": 4
+    },
+    {
+     "birim": "adet",
+     "ad": "1 küp",
+     "gram": 4
+    }
+   ],
+   "kaynak": "USDA FDC 169655 (SR Legacy: Sugars, granulated)"
+  },
+  {
+   "id": "melas",
+   "ad": "Melas (şeker kamışı pekmezi)",
+   "kategori": "tatli",
+   "kcal": 290,
+   "protein": 0,
+   "karb": 74.7,
+   "yag": 0.1,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 20
+    }
+   ],
+   "kaynak": "USDA FDC 168820 (SR Legacy: Molasses); not: Şeker kamışı melası; üzüm pekmezi DEĞİL"
+  },
+  {
+   "id": "pul_biber",
+   "ad": "Kırmızı toz biber (paprika)",
+   "kategori": "yag-sos",
+   "kcal": 282,
+   "protein": 14.1,
+   "karb": 54,
+   "yag": 12.9,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 tatlı kaşığı",
+     "gram": 2
+    }
+   ],
+   "kaynak": "USDA FDC 171329 (SR Legacy: Spices, paprika)"
+  },
+  {
+   "id": "karabiber",
+   "ad": "Karabiber",
+   "kategori": "yag-sos",
+   "kcal": 251,
+   "protein": 10.4,
+   "karb": 64,
+   "yag": 3.3,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 çay kaşığı",
+     "gram": 2
+    }
+   ],
+   "kaynak": "USDA FDC 170931 (SR Legacy: Spices, pepper, black)"
+  },
+  {
+   "id": "kimyon",
+   "ad": "Kimyon",
+   "kategori": "yag-sos",
+   "kcal": 375,
+   "protein": 17.8,
+   "karb": 44.2,
+   "yag": 22.3,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 çay kaşığı",
+     "gram": 2
+    }
+   ],
+   "kaynak": "USDA FDC 170923 (SR Legacy: Spices, cumin seed)"
+  },
+  {
+   "id": "tuz",
+   "ad": "Tuz",
+   "kategori": "yag-sos",
+   "kcal": 0,
+   "protein": 0,
+   "karb": 0,
+   "yag": 0,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 çay kaşığı",
+     "gram": 6
+    }
+   ],
+   "kaynak": "USDA FDC 173468 (SR Legacy: Salt, table)"
+  },
+  {
+   "id": "cikolata_sutlu",
+   "ad": "Sütlü çikolata",
+   "kategori": "tatli",
+   "kcal": 535,
+   "protein": 7.7,
+   "karb": 59.4,
+   "yag": 29.7,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kare",
+     "gram": 6
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1 küçük tablet",
+     "gram": 30
+    }
+   ],
+   "kaynak": "USDA FDC 167587 (SR Legacy: Candies, milk chocolate)"
+  },
+  {
+   "id": "cikolata_bitter",
+   "ad": "Bitter çikolata (%45-85 kakao)",
+   "kategori": "tatli",
+   "kcal": 550,
+   "protein": 5.1,
+   "karb": 60,
+   "yag": 32.2,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kare",
+     "gram": 10
+    }
+   ],
+   "kaynak": "USDA FDC 170274 (SR Legacy: Candies, chocolate, dark, NFS (45-59% cacao solids 90%; 60-69% cacao solids 5%; 70-85% cacao solids 5%))"
+  },
+  {
+   "id": "cikolata_damla",
+   "ad": "Çikolata damlası (yarı tatlı)",
+   "kategori": "tatli",
+   "kcal": 480,
+   "protein": 4.2,
+   "karb": 63.9,
+   "yag": 30,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 12
+    }
+   ],
+   "kaynak": "USDA FDC 167976 (SR Legacy: Candies, semisweet chocolate)"
+  },
+  {
+   "id": "kakao_tozu",
+   "ad": "Kakao tozu (şekersiz)",
+   "kategori": "tatli",
+   "kcal": 228,
+   "protein": 19.6,
+   "karb": 57.9,
+   "yag": 13.7,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 5
+    }
+   ],
+   "kaynak": "USDA FDC 169593 (SR Legacy: Cocoa, dry powder, unsweetened)"
+  },
+  {
+   "id": "helva_tahin",
+   "ad": "Tahin helvası",
+   "kategori": "tatli",
+   "kcal": 469,
+   "protein": 12.5,
+   "karb": 60.5,
+   "yag": 21.5,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 dilim",
+     "gram": 30
+    }
+   ],
+   "kaynak": "USDA FDC 167996 (SR Legacy: Candies, halavah, plain)"
+  },
+  {
+   "id": "biskuvi_tereyagli",
+   "ad": "Tereyağlı bisküvi",
+   "kategori": "tatli",
+   "kcal": 467,
+   "protein": 6.1,
+   "karb": 68.9,
+   "yag": 18.8,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 8
+    }
+   ],
+   "kaynak": "USDA FDC 172819 (SR Legacy: Cookies, butter, commercially prepared, unenriched)"
+  },
+  {
+   "id": "kurabiye_yulafli",
+   "ad": "Yulaflı kurabiye",
+   "kategori": "tatli",
+   "kcal": 450,
+   "protein": 6.2,
+   "karb": 68.7,
+   "yag": 18.1,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 18
+    }
+   ],
+   "kaynak": "USDA FDC 172725 (SR Legacy: Cookies, oatmeal, commercially prepared, regular)"
+  },
+  {
+   "id": "kurabiye_cikolata_parcali",
+   "ad": "Çikolata parçalı kurabiye",
+   "kategori": "tatli",
+   "kcal": 492,
+   "protein": 5.1,
+   "karb": 65.4,
+   "yag": 24.7,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 15
+    }
+   ],
+   "kaynak": "USDA FDC 172716 (SR Legacy: Cookies, chocolate chip, commercially prepared, regular, higher fat, enriched)"
+  },
+  {
+   "id": "kek_kremali",
+   "ad": "Kek (vanilya kremalı)",
+   "kategori": "tatli",
+   "kcal": 391,
+   "protein": 3,
+   "karb": 56.2,
+   "yag": 17.9,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 dilim",
+     "gram": 60
+    }
+   ],
+   "kaynak": "USDA FDC 174945 (SR Legacy: Cake, yellow, commercially prepared, with vanilla frosting)"
+  },
+  {
+   "id": "elmali_turta",
+   "ad": "Elmalı turta",
+   "kategori": "tatli",
+   "kcal": 237,
+   "protein": 1.9,
+   "karb": 34,
+   "yag": 11,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 dilim",
+     "gram": 125
+    }
+   ],
+   "kaynak": "USDA FDC 175011 (SR Legacy: Pie, apple, commercially prepared, enriched flour)"
+  },
+  {
+   "id": "donut",
+   "ad": "Donut (şekerli, mayalı)",
+   "kategori": "tatli",
+   "kcal": 421,
+   "protein": 6.1,
+   "karb": 47.9,
+   "yag": 22.7,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 60
+    }
+   ],
+   "kaynak": "USDA FDC 172758 (SR Legacy: Doughnuts, yeast-leavened, glazed, enriched (includes honey buns))"
+  },
+  {
+   "id": "kruvasan",
+   "ad": "Kruvasan (tereyağlı)",
+   "kategori": "tatli",
+   "kcal": 406,
+   "protein": 8.2,
+   "karb": 45.8,
+   "yag": 21,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 57
+    }
+   ],
+   "kaynak": "USDA FDC 174987 (SR Legacy: Croissants, butter)"
+  },
+  {
+   "id": "puding_vanilyali",
+   "ad": "Puding (vanilyalı, hazır)",
+   "kategori": "tatli",
+   "kcal": 130,
+   "protein": 1.5,
+   "karb": 22.6,
+   "yag": 3.8,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kase",
+     "gram": 120
+    }
+   ],
+   "kaynak": "USDA FDC 169608 (SR Legacy: Puddings, vanilla, ready-to-eat)"
+  },
+  {
+   "id": "pankek",
+   "ad": "Pankek (hazır karışımdan)",
+   "kategori": "tatli",
+   "kcal": 194,
+   "protein": 5.2,
+   "karb": 36.7,
+   "yag": 2.5,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 40
+    }
+   ],
+   "kaynak": "USDA FDC 175006 (SR Legacy: Pancakes, plain, dry mix, complete, prepared)"
+  },
+  {
+   "id": "patates_cipsi",
+   "ad": "Patates cipsi",
+   "kategori": "atistirmalik",
+   "kcal": 532,
+   "protein": 6.4,
+   "karb": 53.8,
+   "yag": 34,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 küçük paket",
+     "gram": 30
+    }
+   ],
+   "kaynak": "USDA FDC 169677 (SR Legacy: Snacks, potato chips, plain, salted)"
+  },
+  {
+   "id": "pretzel",
+   "ad": "Pretzel (tuzlu)",
+   "kategori": "atistirmalik",
+   "kcal": 384,
+   "protein": 10,
+   "karb": 80.4,
+   "yag": 2.9,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 avuç",
+     "gram": 30
+    }
+   ],
+   "kaynak": "USDA FDC 167555 (SR Legacy: Snacks, pretzels, hard, plain, salted)"
+  },
+  {
+   "id": "pizza_peynirli_donuk",
+   "ad": "Pizza (peynirli, dondurulmuş, pişmiş)",
+   "kategori": "yemek",
+   "kcal": 268,
+   "protein": 10.4,
+   "karb": 29,
+   "yag": 12.3,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 dilim",
+     "gram": 107
+    }
+   ],
+   "kaynak": "USDA FDC 170317 (SR Legacy: Pizza, cheese topping, regular crust, frozen, cooked)"
+  },
+  {
+   "id": "su",
+   "ad": "Su",
+   "kategori": "icecek",
+   "kcal": 0,
+   "protein": 0,
+   "karb": 0,
+   "yag": 0,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 su bardağı",
+     "gram": 200
+    }
+   ],
+   "kaynak": "USDA FDC 174158 (SR Legacy: Water, bottled, generic)"
+  },
+  {
+   "id": "cay_siyah",
+   "ad": "Çay (siyah, şekersiz)",
+   "kategori": "icecek",
+   "kcal": 1,
+   "protein": 0,
+   "karb": 0.3,
+   "yag": 0,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 ince belli bardak",
+     "gram": 100
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1 su bardağı",
+     "gram": 200
+    }
+   ],
+   "kaynak": "USDA FDC 173227 (SR Legacy: Beverages, tea, black, brewed, prepared with tap water)"
+  },
+  {
+   "id": "cay_yesil",
+   "ad": "Yeşil çay (şekersiz)",
+   "kategori": "icecek",
+   "kcal": 1,
+   "protein": 0.2,
+   "karb": 0,
+   "yag": 0,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 su bardağı",
+     "gram": 200
+    }
+   ],
+   "kaynak": "USDA FDC 171917 (SR Legacy: Beverages, tea, green, brewed, regular)"
+  },
+  {
+   "id": "kahve_filtre",
+   "ad": "Filtre kahve (şekersiz)",
+   "kategori": "icecek",
+   "kcal": 1,
+   "protein": 0.1,
+   "karb": 0,
+   "yag": 0,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 fincan",
+     "gram": 240
+    }
+   ],
+   "kaynak": "USDA FDC 171890 (SR Legacy: Beverages, coffee, brewed, prepared with tap water)"
+  },
+  {
+   "id": "espresso",
+   "ad": "Espresso",
+   "kategori": "icecek",
+   "kcal": 9,
+   "protein": 0.1,
+   "karb": 1.7,
+   "yag": 0.2,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 shot",
+     "gram": 30
+    }
+   ],
+   "kaynak": "USDA FDC 171891 (SR Legacy: Beverages, coffee, brewed, espresso, restaurant-prepared)"
+  },
+  {
+   "id": "kahve_hazir_toz",
+   "ad": "Hazır kahve (toz)",
+   "kategori": "icecek",
+   "kcal": 353,
+   "protein": 12.2,
+   "karb": 75.4,
+   "yag": 0.5,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 çay kaşığı",
+     "gram": 2
+    }
+   ],
+   "kaynak": "USDA FDC 171893 (SR Legacy: Beverages, coffee, instant, regular, powder)"
+  },
+  {
+   "id": "portakal_suyu",
+   "ad": "Portakal suyu (taze sıkılmış)",
+   "kategori": "icecek",
+   "kcal": 45,
+   "protein": 0.7,
+   "karb": 10.4,
+   "yag": 0.2,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 su bardağı",
+     "gram": 210
+    }
+   ],
+   "kaynak": "USDA FDC 169098 (SR Legacy: Orange juice, raw (Includes foods for USDA's Food Distribution Program))"
+  },
+  {
+   "id": "elma_suyu",
+   "ad": "Elma suyu (şekersiz)",
+   "kategori": "icecek",
+   "kcal": 46,
+   "protein": 0.1,
+   "karb": 11.3,
+   "yag": 0.1,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 su bardağı",
+     "gram": 210
+    }
+   ],
+   "kaynak": "USDA FDC 173933 (SR Legacy: Apple juice, canned or bottled, unsweetened, without added ascorbic acid)"
+  },
+  {
+   "id": "uzum_suyu",
+   "ad": "Üzüm suyu (şekersiz)",
+   "kategori": "icecek",
+   "kcal": 60,
+   "protein": 0.4,
+   "karb": 14.8,
+   "yag": 0.1,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 su bardağı",
+     "gram": 210
+    }
+   ],
+   "kaynak": "USDA FDC 173042 (SR Legacy: Grape juice, canned or bottled, unsweetened, without added ascorbic acid)"
+  },
+  {
+   "id": "limon_suyu",
+   "ad": "Limon suyu",
+   "kategori": "icecek",
+   "kcal": 22,
+   "protein": 0.4,
+   "karb": 6.9,
+   "yag": 0.2,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 yemek kaşığı",
+     "gram": 15
+    }
+   ],
+   "kaynak": "USDA FDC 167747 (SR Legacy: Lemon juice, raw)"
+  },
+  {
+   "id": "kola",
+   "ad": "Kola",
+   "kategori": "icecek",
+   "kcal": 42,
+   "protein": 0,
+   "karb": 10.4,
+   "yag": 0.3,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 kutu (330 ml)",
+     "gram": 340
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1 su bardağı",
+     "gram": 205
+    }
+   ],
+   "kaynak": "USDA FDC 174852 (SR Legacy: Beverages, carbonated, cola, regular)"
+  },
+  {
+   "id": "gazoz_portakal",
+   "ad": "Portakallı gazoz",
+   "kategori": "icecek",
+   "kcal": 48,
+   "protein": 0,
+   "karb": 12.3,
+   "yag": 0,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 kutu (330 ml)",
+     "gram": 340
+    }
+   ],
+   "kaynak": "USDA FDC 174854 (SR Legacy: Beverages, carbonated, orange)"
+  },
+  {
+   "id": "enerji_icecegi",
+   "ad": "Enerji içeceği",
+   "kategori": "icecek",
+   "kcal": 43,
+   "protein": 0.5,
+   "karb": 10.2,
+   "yag": 0,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 kutu (250 ml)",
+     "gram": 258
+    }
+   ],
+   "kaynak": "USDA FDC 173210 (SR Legacy: Beverages, Energy drink, RED BULL)"
+  },
+  {
+   "id": "badem_sutu",
+   "ad": "Badem sütü (şekersiz)",
+   "kategori": "icecek",
+   "kcal": 15,
+   "protein": 0.4,
+   "karb": 1.3,
+   "yag": 1,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 su bardağı",
+     "gram": 205
+    }
+   ],
+   "kaynak": "USDA FDC 174832 (SR Legacy: Beverages, almond milk, unsweetened, shelf stable)"
+  },
+  {
+   "id": "soya_sutu",
+   "ad": "Soya sütü",
+   "kategori": "icecek",
+   "kcal": 54,
+   "protein": 3.3,
+   "karb": 6.3,
+   "yag": 1.8,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 su bardağı",
+     "gram": 210
+    }
+   ],
+   "kaynak": "USDA FDC 172446 (SR Legacy: Soymilk, original and vanilla, unfortified)"
+  },
+  {
+   "id": "bira",
+   "ad": "Bira",
+   "kategori": "alkollu-icecek",
+   "kcal": 43,
+   "protein": 0.5,
+   "karb": 3.6,
+   "yag": 0,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 şişe (330 ml)",
+     "gram": 340
+    }
+   ],
+   "kaynak": "USDA FDC 168746 (SR Legacy: Alcoholic beverage, beer, regular, all)"
+  },
+  {
+   "id": "sarap_kirmizi",
+   "ad": "Kırmızı şarap",
+   "kategori": "alkollu-icecek",
+   "kcal": 85,
+   "protein": 0.1,
+   "karb": 2.6,
+   "yag": 0,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kadeh",
+     "gram": 150
+    }
+   ],
+   "kaynak": "USDA FDC 173190 (SR Legacy: Alcoholic beverage, wine, table, red)"
+  },
+  {
+   "id": "corba_tavuk_sehriye_konserve",
+   "ad": "Tavuk suyuna şehriye çorbası (konserve)",
+   "kategori": "corba",
+   "kcal": 24,
+   "protein": 1.2,
+   "karb": 3,
+   "yag": 0.8,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kase",
+     "gram": 250
+    }
+   ],
+   "kaynak": "USDA FDC 172909 (SR Legacy: Soup, chicken noodle, canned, prepared with equal volume water)"
+  },
+  {
+   "id": "mercimek_corbasi",
+   "ad": "Mercimek çorbası",
+   "kategori": "corba",
+   "kcal": 54,
+   "protein": 2.6,
+   "karb": 7.5,
+   "yag": 1.7,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kase",
+     "gram": 250
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1 kepçe",
+     "gram": 120
+    }
+   ],
+   "kaynak": "hesaplanmış: 100 g lentils (FDC 174284) + 60 g onions (FDC 170000) + 40 g carrots (FDC 170393) + 15 g oil (FDC 171413) + 15 g tomato products (FDC 170459) + 900 g su; pişmiş toplam 1000 g (tahmini verim)"
+  },
+  {
+   "id": "ezogelin_corbasi",
+   "ad": "Ezogelin çorbası",
+   "kategori": "corba",
+   "kcal": 42,
+   "protein": 1.9,
+   "karb": 6.8,
+   "yag": 1,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kase",
+     "gram": 250
+    }
+   ],
+   "kaynak": "hesaplanmış: 60 g lentils (FDC 174284) + 20 g bulgur (FDC 170688) + 10 g rice (FDC 168877) + 40 g onions (FDC 170000) + 15 g tomato products (FDC 170459) + 10 g butter (FDC 173410) + 900 g su; pişmiş toplam 1000 g (tahmini verim)"
+  },
+  {
+   "id": "domates_corbasi",
+   "ad": "Domates çorbası",
+   "kategori": "corba",
+   "kcal": 33,
+   "protein": 0.8,
+   "karb": 3.4,
+   "yag": 1.9,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kase",
+     "gram": 250
+    }
+   ],
+   "kaynak": "hesaplanmış: 300 g tomatoes (FDC 170457) + 15 g wheat flour (FDC 168894) + 15 g butter (FDC 173410) + 50 g milk (FDC 171265) + 450 g su; pişmiş toplam 750 g (tahmini verim)"
+  },
+  {
+   "id": "menemen",
+   "ad": "Menemen",
+   "kategori": "yemek",
+   "kcal": 111,
+   "protein": 5.9,
+   "karb": 3.5,
+   "yag": 8.3,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 200
+    }
+   ],
+   "kaynak": "hesaplanmış: 150 g egg (FDC 171287) + 200 g tomatoes (FDC 170457) + 80 g peppers (FDC 170427) + 15 g oil (FDC 171017); pişmiş toplam 360 g (tahmini verim)"
+  },
+  {
+   "id": "omlet",
+   "ad": "Omlet (sade)",
+   "kategori": "yemek",
+   "kcal": 182,
+   "protein": 11.2,
+   "karb": 1.3,
+   "yag": 14.3,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon (2 yumurta)",
+     "gram": 110
+    }
+   ],
+   "kaynak": "hesaplanmış: 120 g egg (FDC 171287) + 20 g milk (FDC 171265) + 8 g oil (FDC 171017); pişmiş toplam 140 g (tahmini verim)"
+  },
+  {
+   "id": "kasarli_tost",
+   "ad": "Kaşarlı tost (ekmek + Gouda)",
+   "kategori": "yemek",
+   "kcal": 310,
+   "protein": 13.8,
+   "karb": 32.6,
+   "yag": 13.6,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 93
+    }
+   ],
+   "kaynak": "hesaplanmış: 60 g bread (FDC 174924) + 30 g cheese (FDC 171241) + 3 g butter (FDC 173410); pişmiş toplam 93 g (tahmini verim)"
+  },
+  {
+   "id": "pilav_tereyagli",
+   "ad": "Pirinç pilavı (tereyağlı)",
+   "kategori": "yemek",
+   "kcal": 159,
+   "protein": 2.6,
+   "karb": 26.8,
+   "yag": 4.3,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 tabak",
+     "gram": 180
+    }
+   ],
+   "kaynak": "hesaplanmış: 190 g rice (FDC 168878) + 10 g butter (FDC 173410); pişmiş toplam 200 g (tahmini verim)"
+  },
+  {
+   "id": "bulgur_pilavi_domatesli",
+   "ad": "Bulgur pilavı (domatesli)",
+   "kategori": "yemek",
+   "kcal": 115,
+   "protein": 3,
+   "karb": 17.8,
+   "yag": 4.2,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 tabak",
+     "gram": 180
+    }
+   ],
+   "kaynak": "hesaplanmış: 185 g bulgur (FDC 170287) + 8 g oil (FDC 171017) + 7 g tomato products (FDC 170459); pişmiş toplam 200 g (tahmini verim)"
+  },
+  {
+   "id": "kuru_fasulye_yemegi",
+   "ad": "Kuru fasulye yemeği (salçalı, etsiz)",
+   "kategori": "yemek",
+   "kcal": 115,
+   "protein": 5.7,
+   "karb": 15.8,
+   "yag": 3.6,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 250
+    }
+   ],
+   "kaynak": "hesaplanmış: 250 g beans (FDC 175203) + 50 g onions (FDC 170000) + 20 g tomato products (FDC 170459) + 15 g oil (FDC 171017) + 150 g su; pişmiş toplam 450 g (tahmini verim)"
+  },
+  {
+   "id": "nohut_yemegi",
+   "ad": "Nohut yemeği (salçalı, etsiz)",
+   "kategori": "yemek",
+   "kcal": 129,
+   "protein": 5.2,
+   "karb": 17.1,
+   "yag": 4.8,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 250
+    }
+   ],
+   "kaynak": "hesaplanmış: 250 g chickpeas (garbanzo beans (FDC 173757) + 50 g onions (FDC 170000) + 20 g tomato products (FDC 170459) + 15 g oil (FDC 171017) + 150 g su; pişmiş toplam 450 g (tahmini verim)"
+  },
+  {
+   "id": "taze_fasulye_zeytinyagli",
+   "ad": "Zeytinyağlı taze fasulye",
+   "kategori": "yemek",
+   "kcal": 95,
+   "protein": 1.7,
+   "karb": 7.1,
+   "yag": 7.4,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 150
+    }
+   ],
+   "kaynak": "hesaplanmış: 200 g beans (FDC 169961) + 60 g tomatoes (FDC 170457) + 40 g onions (FDC 170000) + 20 g oil (FDC 171413); pişmiş toplam 280 g (tahmini verim)"
+  },
+  {
+   "id": "karniyarik",
+   "ad": "Karnıyarık",
+   "kategori": "yemek",
+   "kcal": 132,
+   "protein": 6.1,
+   "karb": 5.4,
+   "yag": 9.9,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 250
+    }
+   ],
+   "kaynak": "hesaplanmış: 200 g eggplant (FDC 169228) + 60 g beef (FDC 174032) + 30 g onions (FDC 170000) + 40 g tomatoes (FDC 170457) + 20 g oil (FDC 171017); pişmiş toplam 300 g (tahmini verim)"
+  },
+  {
+   "id": "tavuk_sote",
+   "ad": "Tavuk sote (biberli, domatesli)",
+   "kategori": "yemek",
+   "kcal": 143,
+   "protein": 19,
+   "karb": 2,
+   "yag": 6.2,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 200
+    }
+   ],
+   "kaynak": "hesaplanmış: 150 g chicken (FDC 171477) + 60 g peppers (FDC 170427) + 60 g tomatoes (FDC 170457) + 10 g oil (FDC 171017); pişmiş toplam 250 g (tahmini verim)"
+  },
+  {
+   "id": "kofte_izgara",
+   "ad": "Izgara köfte (ekmek ve soğanlı)",
+   "kategori": "yemek",
+   "kcal": 243,
+   "protein": 23.9,
+   "karb": 3.3,
+   "yag": 14.1,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 köfte",
+     "gram": 40
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon (4 köfte)",
+     "gram": 160
+    }
+   ],
+   "kaynak": "hesaplanmış: 90 g beef (FDC 174032) + 6 g bread (FDC 174924) + 4 g onions (FDC 170000); pişmiş toplam 100 g (tahmini verim)"
+  },
+  {
+   "id": "yaprak_sarma_zeytinyagli",
+   "ad": "Zeytinyağlı yaprak sarma",
+   "kategori": "yemek",
+   "kcal": 190,
+   "protein": 2.5,
+   "karb": 20.6,
+   "yag": 11,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 20
+    },
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon (6 adet)",
+     "gram": 120
+    }
+   ],
+   "kaynak": "hesaplanmış: 60 g rice (FDC 168878) + 15 g grape leaves (FDC 169393) + 10 g onions (FDC 170000) + 10 g oil (FDC 171413); pişmiş toplam 95 g (tahmini verim)"
+  },
+  {
+   "id": "patates_puresi",
+   "ad": "Patates püresi",
+   "kategori": "yemek",
+   "kcal": 108,
+   "protein": 2,
+   "karb": 16.9,
+   "yag": 3.8,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 200
+    }
+   ],
+   "kaynak": "hesaplanmış: 200 g potatoes (FDC 170438) + 40 g milk (FDC 171265) + 10 g butter (FDC 173410); pişmiş toplam 250 g (tahmini verim)"
+  },
+  {
+   "id": "makarna_domates_soslu",
+   "ad": "Domates soslu makarna",
+   "kategori": "yemek",
+   "kcal": 137,
+   "protein": 4.2,
+   "karb": 22.2,
+   "yag": 3.3,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 tabak",
+     "gram": 235
+    }
+   ],
+   "kaynak": "hesaplanmış: 150 g pasta (FDC 169737) + 80 g sauce (FDC 171192) + 5 g oil (FDC 171413); pişmiş toplam 235 g (tahmini verim)"
+  },
+  {
+   "id": "su_boregi_peynirli",
+   "ad": "Peynirli börek (su böreği tipi)",
+   "kategori": "yemek",
+   "kcal": 324,
+   "protein": 10.4,
+   "karb": 32.4,
+   "yag": 16.7,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 dilim",
+     "gram": 100
+    }
+   ],
+   "kaynak": "hesaplanmış: 100 g wheat flour (FDC 168894) + 25 g egg (FDC 171287) + 80 g cheese (FDC 173420) + 30 g milk (FDC 171265) + 25 g butter (FDC 173410); pişmiş toplam 250 g (tahmini verim)"
+  },
+  {
+   "id": "gozleme_peynirli",
+   "ad": "Peynirli gözleme",
+   "kategori": "yemek",
+   "kcal": 340,
+   "protein": 10.7,
+   "karb": 48.2,
+   "yag": 11.1,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 130
+    }
+   ],
+   "kaynak": "hesaplanmış: 80 g wheat flour (FDC 168894) + 40 g cheese (FDC 173420) + 5 g oil (FDC 171017); pişmiş toplam 130 g (tahmini verim)"
+  },
+  {
+   "id": "lahmacun",
+   "ad": "Lahmacun",
+   "kategori": "yemek",
+   "kcal": 331,
+   "protein": 11.1,
+   "karb": 45.5,
+   "yag": 11.1,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 105
+    }
+   ],
+   "kaynak": "hesaplanmış: 60 g wheat flour (FDC 168894) + 30 g beef (FDC 174036) + 15 g tomatoes (FDC 170457) + 15 g onions (FDC 170000) + 5 g oil (FDC 171017); pişmiş toplam 105 g (tahmini verim)"
+  },
+  {
+   "id": "pogaca_peynirli",
+   "ad": "Peynirli poğaça",
+   "kategori": "yemek",
+   "kcal": 410,
+   "protein": 9.9,
+   "karb": 41.5,
+   "yag": 22.6,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 60
+    }
+   ],
+   "kaynak": "hesaplanmış: 100 g wheat flour (FDC 168894) + 20 g butter (FDC 173410) + 15 g oil (FDC 171017) + 20 g yogurt (FDC 171284) + 15 g egg (FDC 171287) + 40 g cheese (FDC 173420); pişmiş toplam 190 g (tahmini verim)"
+  },
+  {
+   "id": "simit",
+   "ad": "Simit",
+   "kategori": "ekmek-tahil",
+   "kcal": 303,
+   "protein": 8.4,
+   "karb": 58.5,
+   "yag": 3.5,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 adet",
+     "gram": 110
+    }
+   ],
+   "kaynak": "hesaplanmış: 100 g wheat flour (FDC 168894) + 8 g seeds (FDC 170150) + 5 g molasses (FDC 168820); pişmiş toplam 140 g (tahmini verim)"
+  },
+  {
+   "id": "coban_salatasi",
+   "ad": "Çoban salatası (zeytinyağlı)",
+   "kategori": "yemek",
+   "kcal": 47,
+   "protein": 0.8,
+   "karb": 4.2,
+   "yag": 3.5,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 porsiyon",
+     "gram": 200
+    }
+   ],
+   "kaynak": "hesaplanmış: 200 g tomatoes (FDC 170457) + 150 g cucumber (FDC 168409) + 50 g peppers (FDC 170427) + 30 g onions (FDC 170000) + 15 g oil (FDC 171413) + 10 g lemon juice (FDC 167747); pişmiş toplam 455 g (tahmini verim)"
+  },
+  {
+   "id": "cacik",
+   "ad": "Cacık",
+   "kategori": "yemek",
+   "kcal": 60,
+   "protein": 2.5,
+   "karb": 4.5,
+   "yag": 3.8,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kase",
+     "gram": 150
+    }
+   ],
+   "kaynak": "hesaplanmış: 200 g yogurt (FDC 171284) + 100 g cucumber (FDC 168409) + 3 g garlic (FDC 169230) + 5 g oil (FDC 171413); pişmiş toplam 308 g (tahmini verim)"
+  },
+  {
+   "id": "ayran",
+   "ad": "Ayran",
+   "kategori": "icecek",
+   "kcal": 31,
+   "protein": 1.7,
+   "karb": 2.3,
+   "yag": 1.6,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 su bardağı",
+     "gram": 200
+    }
+   ],
+   "kaynak": "hesaplanmış: 100 g yogurt (FDC 171284) + 100 g su; pişmiş toplam 200 g (tahmini verim)"
+  },
+  {
+   "id": "sutlac",
+   "ad": "Sütlaç",
+   "kategori": "tatli",
+   "kcal": 100,
+   "protein": 3.2,
+   "karb": 15.4,
+   "yag": 2.9,
+   "porsiyonlar": [
+    {
+     "birim": "porsiyon",
+     "ad": "1 kase",
+     "gram": 150
+    }
+   ],
+   "kaynak": "hesaplanmış: 150 g milk (FDC 171265) + 12 g sugars (FDC 169655) + 25 g rice (FDC 168878); pişmiş toplam 170 g (tahmini verim)"
+  },
+  {
+   "id": "baklava",
+   "ad": "Baklava (fıstıklı/cevizli)",
+   "kategori": "tatli",
+   "kcal": 427,
+   "protein": 5.9,
+   "karb": 49.8,
+   "yag": 24.1,
+   "porsiyonlar": [
+    {
+     "birim": "adet",
+     "ad": "1 dilim",
+     "gram": 50
+    }
+   ],
+   "kaynak": "hesaplanmış: 40 g wheat flour (FDC 168894) + 30 g nuts (FDC 170187) + 20 g butter (FDC 173410) + 40 g sugars (FDC 169655); pişmiş toplam 150 g (tahmini verim)"
+  }
+ ]
+}
