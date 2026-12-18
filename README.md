@@ -23,6 +23,11 @@ Hesap açmak gerekmez, internet bağlantısı kullanılmaz; bütün veriler ciha
 - **Açık / koyu tema**, hareket azaltma ayarına saygı, büyük dokunma alanları.
 - **Yedekleme:** Bütün veriler tek tıkla JSON olarak dışa aktarılabilir.
 
+## İndir
+
+- **Android uygulaması:** [Beslenme-Takip.apk](apk/Beslenme-Takip.apk) (23 MB). Telefonda kurarken "bilinmeyen kaynaklardan yükleme" izni istenir.
+- **Proje sunumu:** [Beslenme-Takip-Sunum.pptx](sunum/Beslenme-Takip-Sunum.pptx)
+
 ## Kullanılan teknolojiler
 
 | Alan | Paket |
